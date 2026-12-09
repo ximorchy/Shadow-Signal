@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "a1-01",
+    "level": "A1",
+    "title": "Morning signal",
+    "text": "I usually wake up before the alarm."
+  },
+  {
+    "id": "a1-02",
+    "level": "A1",
+    "title": "Near home",
+    "text": "There is a café near my house."
+  },
+  {
+    "id": "a1-03",
+    "level": "A1",
+    "title": "One more stop",
+    "text": "Could you tell me where to get off?"
+  },
+  {
+    "id": "a2-01",
+    "level": "A2",
+    "title": "Late train",
+    "text": "The train was delayed because of the heavy rain."
+  },
+  {
+    "id": "a2-02",
+    "level": "A2",
+    "title": "New routine",
+    "text": "I have been trying to read before I go to bed."
+  },
+  {
+    "id": "a2-03",
+    "level": "A2",
+    "title": "At the market",
+    "text": "We ran out of apples, so I picked up some pears."
+  },
+  {
+    "id": "b1-01",
+    "level": "B1",
+    "title": "A good question",
+    "text": "I was about to leave when she asked me to stay."
+  },
+  {
+    "id": "b1-02",
+    "level": "B1",
+    "title": "The old camera",
+    "text": "It turned out that the camera still worked perfectly."
+  },
+  {
+    "id": "b1-03",
+    "level": "B1",
+    "title": "Making a choice",
+    "text": "If we leave early, we should get there before sunset."
+  },
+  {
+    "id": "b2-01",
+    "level": "B2",
+    "title": "Quiet confidence",
+    "text": "She came across as calm, even though she was nervous."
+  },
+  {
+    "id": "b2-02",
+    "level": "B2",
+    "title": "A moving deadline",
+    "text": "The launch was pushed back while the team addressed a few issues."
+  },
+  {
+    "id": "b2-03",
+    "level": "B2",
+    "title": "Unexpected weather",
+    "text": "We had barely reached the coast when the fog rolled in."
+  },
+  {
+    "id": "c1-01",
+    "level": "C1",
+    "title": "Hidden assumptions",
+    "text": "The proposal rests on an assumption that has yet to be tested."
+  },
+  {
+    "id": "c1-02",
+    "level": "C1",
+    "title": "The bigger picture",
+    "text": "A narrow focus on short-term gains can obscure the underlying risks."
+  },
+  {
+    "id": "c1-03",
+    "level": "C1",
+    "title": "A subtle shift",
+    "text": "What began as a practical compromise gradually became the new standard."
+  },
+  {
+    "id": "a1-04",
+    "level": "A1",
+    "title": "My family",
+    "text": "My family lives in a small town."
+  },
+  {
+    "id": "a1-05",
+    "level": "A1",
+    "title": "A cup of tea",
+    "text": "I would like a cup of tea, please."
+  },
+  {
+    "id": "a1-06",
+    "level": "A1",
+    "title": "At the bus stop",
+    "text": "The bus stop is across from the library."
+  },
+  {
+    "id": "a1-07",
+    "level": "A1",
+    "title": "A busy day",
+    "text": "I have a busy day on Monday."
+  },
+  {
+    "id": "a1-08",
+    "level": "A1",
+    "title": "My brother",
+    "text": "My brother works in a shop near the station."
+  },
+  {
+    "id": "a1-09",
+    "level": "A1",
+    "title": "The weather",
+    "text": "It is sunny, but the wind is cold."
+  },
+  {
+    "id": "a1-10",
+    "level": "A1",
+    "title": "A new book",
+    "text": "She has a new book in her bag."
+  },
+  {
+    "id": "a1-11",
+    "level": "A1",
+    "title": "After work",
+    "text": "We eat dinner together after work."
+  },
+  {
+    "id": "a1-12",
+    "level": "A1",
+    "title": "On the table",
+    "text": "There are two apples on the table."
+  },
+  {
+    "id": "a1-13",
+    "level": "A1",
+    "title": "At the weekend",
+    "text": "They visit their grandparents at the weekend."
+  },
+  {
+    "id": "a1-14",
+    "level": "A1",
+    "title": "My favourite room",
+    "text": "My favourite room is the kitchen."
+  },
+  {
+    "id": "a1-15",
+    "level": "A1",
+    "title": "A short walk",
+    "text": "Let us take a short walk in the park."
+  },
+  {
+    "id": "a1-16",
+    "level": "A1",
+    "title": "At the station",
+    "text": "The train leaves at nine o’clock."
+  },
+  {
+    "id": "a1-17",
+    "level": "A1",
+    "title": "A helpful neighbour",
+    "text": "Our neighbour has a friendly dog."
+  },
+  {
+    "id": "a1-18",
+    "level": "A1",
+    "title": "In the morning",
+    "text": "He drinks coffee every morning."
+  },
+  {
+    "id": "a1-19",
+    "level": "A1",
+    "title": "A blue jacket",
+    "text": "I am wearing a blue jacket today."
+  },
+  {
+    "id": "a1-20",
+    "level": "A1",
+    "title": "The next street",
+    "text": "Turn left at the next street."
+  },
+  {
+    "id": "a1-21",
+    "level": "A1",
+    "title": "My birthday",
+    "text": "My birthday is in April."
+  },
+  {
+    "id": "a1-22",
+    "level": "A1",
+    "title": "A small shop",
+    "text": "There is a small shop beside the hotel."
+  },
+  {
+    "id": "a1-23",
+    "level": "A1",
+    "title": "At lunchtime",
+    "text": "We usually have lunch at noon."
+  },
+  {
+    "id": "a1-24",
+    "level": "A1",
+    "title": "A good idea",
+    "text": "That is a good idea."
+  },
+  {
+    "id": "a1-25",
+    "level": "A1",
+    "title": "The kitchen door",
+    "text": "Please close the kitchen door."
+  },
+  {
+    "id": "a1-26",
+    "level": "A1",
+    "title": "A family photo",
+    "text": "This photo shows my parents and me."
+  },
+  {
+    "id": "a1-27",
+    "level": "A1",
+    "title": "A quiet evening",
+    "text": "We watch a film on quiet evenings."
+  },
+  {
+    "id": "a1-28",
+    "level": "A1",
+    "title": "The right bus",
+    "text": "Does this bus go to the city centre?"
+  },
+  {
+    "id": "a1-29",
+    "level": "A1",
+    "title": "A glass of water",
+    "text": "Could I have a glass of water?"
+  },
+  {
+    "id": "a1-30",
+    "level": "A1",
+    "title": "My old bicycle",
+    "text": "My old bicycle is in the garage."
+  },
+  {
+    "id": "a1-31",
+    "level": "A1",
+    "title": "A warm coat",
+    "text": "Take a warm coat because it is cold outside."
+  },
+  {
+    "id": "a1-32",
+    "level": "A1",
+    "title": "At the supermarket",
+    "text": "I need some milk and a loaf of bread."
+  },
+  {
+    "id": "a1-33",
+    "level": "A1",
+    "title": "A clean room",
+    "text": "The children keep their room clean."
+  },
+  {
+    "id": "a1-34",
+    "level": "A1",
+    "title": "The first lesson",
+    "text": "Our first lesson starts at eight."
+  },
+  {
+    "id": "a1-35",
+    "level": "A1",
+    "title": "A friendly smile",
+    "text": "The woman at the desk gave me a friendly smile."
+  },
+  {
+    "id": "a1-36",
+    "level": "A1",
+    "title": "A little tired",
+    "text": "I feel a little tired after the long walk."
+  },
+  {
+    "id": "a1-37",
+    "level": "A1",
+    "title": "The post office",
+    "text": "The post office closes at five."
+  },
+  {
+    "id": "a1-38",
+    "level": "A1",
+    "title": "A lovely garden",
+    "text": "There are yellow flowers in the garden."
+  },
+  {
+    "id": "a1-39",
+    "level": "A1",
+    "title": "My phone number",
+    "text": "Can you write your phone number here?"
+  },
+  {
+    "id": "a1-40",
+    "level": "A1",
+    "title": "A late breakfast",
+    "text": "On Sundays, we have breakfast late."
+  },
+  {
+    "id": "a1-41",
+    "level": "A1",
+    "title": "Near the window",
+    "text": "Please put the chair near the window."
+  },
+  {
+    "id": "a1-42",
+    "level": "A1",
+    "title": "A new student",
+    "text": "A new student joined our class today."
+  },
+  {
+    "id": "a1-43",
+    "level": "A1",
+    "title": "The music lesson",
+    "text": "She has a piano lesson on Thursday."
+  },
+  {
+    "id": "a1-44",
+    "level": "A1",
+    "title": "A quick snack",
+    "text": "I ate a quick snack before the meeting."
+  },
+  {
+    "id": "a1-45",
+    "level": "A1",
+    "title": "At the cinema",
+    "text": "We bought our tickets online."
+  },
+  {
+    "id": "a1-46",
+    "level": "A1",
+    "title": "A rainy afternoon",
+    "text": "It often rains here in November."
+  },
+  {
+    "id": "a1-47",
+    "level": "A1",
+    "title": "The red bag",
+    "text": "Is that red bag yours?"
+  },
+  {
+    "id": "a1-48",
+    "level": "A1",
+    "title": "A simple question",
+    "text": "I have a question about this word."
+  },
+  {
+    "id": "a1-49",
+    "level": "A1",
+    "title": "On the second floor",
+    "text": "Their office is on the second floor."
+  },
+  {
+    "id": "a1-50",
+    "level": "A1",
+    "title": "A good night",
+    "text": "I sleep well when the room is quiet."
+  },
+  {
+    "id": "a2-04",
+    "level": "A2",
+    "title": "A change of plans",
+    "text": "We planned to walk, but it started to rain."
+  },
+  {
+    "id": "a2-05",
+    "level": "A2",
+    "title": "The new restaurant",
+    "text": "Have you tried the new restaurant near the bridge?"
+  },
+  {
+    "id": "a2-06",
+    "level": "A2",
+    "title": "An early start",
+    "text": "I left home early to avoid the traffic."
+  },
+  {
+    "id": "a2-07",
+    "level": "A2",
+    "title": "A forgotten wallet",
+    "text": "She noticed that her wallet was missing."
+  },
+  {
+    "id": "a2-08",
+    "level": "A2",
+    "title": "The cooking class",
+    "text": "I learned how to make fresh pasta."
+  },
+  {
+    "id": "a2-09",
+    "level": "A2",
+    "title": "A weekend visit",
+    "text": "We are staying with my aunt for the weekend."
+  },
+  {
+    "id": "a2-10",
+    "level": "A2",
+    "title": "The wrong platform",
+    "text": "We waited on the wrong platform for ten minutes."
+  },
+  {
+    "id": "a2-11",
+    "level": "A2",
+    "title": "A useful app",
+    "text": "This app helps me remember new words."
+  },
+  {
+    "id": "a2-12",
+    "level": "A2",
+    "title": "The long queue",
+    "text": "There was a long queue outside the museum."
+  },
+  {
+    "id": "a2-13",
+    "level": "A2",
+    "title": "A rainy match",
+    "text": "The football match continued despite the rain."
+  },
+  {
+    "id": "a2-14",
+    "level": "A2",
+    "title": "A quiet place",
+    "text": "I found a quiet place to study in the library."
+  },
+  {
+    "id": "a2-15",
+    "level": "A2",
+    "title": "A new colleague",
+    "text": "Our new colleague moved here from Spain."
+  },
+  {
+    "id": "a2-16",
+    "level": "A2",
+    "title": "The missed call",
+    "text": "I called him back when I saw his message."
+  },
+  {
+    "id": "a2-17",
+    "level": "A2",
+    "title": "A busy morning",
+    "text": "She had already finished her tasks by lunchtime."
+  },
+  {
+    "id": "a2-18",
+    "level": "A2",
+    "title": "The hotel room",
+    "text": "Our room overlooked a small square."
+  },
+  {
+    "id": "a2-19",
+    "level": "A2",
+    "title": "A helpful tip",
+    "text": "My teacher showed me a better way to remember it."
+  },
+  {
+    "id": "a2-20",
+    "level": "A2",
+    "title": "The train journey",
+    "text": "We changed trains in Bristol."
+  },
+  {
+    "id": "a2-21",
+    "level": "A2",
+    "title": "A family recipe",
+    "text": "My grandfather taught me this recipe."
+  },
+  {
+    "id": "a2-22",
+    "level": "A2",
+    "title": "The museum ticket",
+    "text": "You can buy a ticket at the entrance."
+  },
+  {
+    "id": "a2-23",
+    "level": "A2",
+    "title": "A broken umbrella",
+    "text": "The wind turned my umbrella inside out."
+  },
+  {
+    "id": "a2-24",
+    "level": "A2",
+    "title": "A late invitation",
+    "text": "They invited us to dinner at the last minute."
+  },
+  {
+    "id": "a2-25",
+    "level": "A2",
+    "title": "The morning walk",
+    "text": "I have started walking to work twice a week."
+  },
+  {
+    "id": "a2-26",
+    "level": "A2",
+    "title": "A difficult choice",
+    "text": "He chose the smaller flat because it was closer to work."
+  },
+  {
+    "id": "a2-27",
+    "level": "A2",
+    "title": "The lost keys",
+    "text": "I found my keys under the sofa."
+  },
+  {
+    "id": "a2-28",
+    "level": "A2",
+    "title": "A day trip",
+    "text": "We took a day trip to a village by the sea."
+  },
+  {
+    "id": "a2-29",
+    "level": "A2",
+    "title": "The cooking smell",
+    "text": "Something delicious was cooking upstairs."
+  },
+  {
+    "id": "a2-30",
+    "level": "A2",
+    "title": "A new hobby",
+    "text": "She has recently taken up photography."
+  },
+  {
+    "id": "a2-31",
+    "level": "A2",
+    "title": "The final exam",
+    "text": "I revised every evening during the week before the exam."
+  },
+  {
+    "id": "a2-32",
+    "level": "A2",
+    "title": "A helpful stranger",
+    "text": "A passer-by showed us the way to the station."
+  },
+  {
+    "id": "a2-33",
+    "level": "A2",
+    "title": "The cold water",
+    "text": "The sea was colder than I expected."
+  },
+  {
+    "id": "a2-34",
+    "level": "A2",
+    "title": "A small repair",
+    "text": "The mechanic fixed the light on my bicycle."
+  },
+  {
+    "id": "a2-35",
+    "level": "A2",
+    "title": "The lunch break",
+    "text": "I usually call my sister during my lunch break."
+  },
+  {
+    "id": "a2-36",
+    "level": "A2",
+    "title": "A busy café",
+    "text": "We had to wait until a table became free."
+  },
+  {
+    "id": "a2-37",
+    "level": "A2",
+    "title": "The wrong size",
+    "text": "These shoes are too small, so I need a larger pair."
+  },
+  {
+    "id": "a2-38",
+    "level": "A2",
+    "title": "A weekend job",
+    "text": "He works in a bookshop on Saturdays."
+  },
+  {
+    "id": "a2-39",
+    "level": "A2",
+    "title": "The empty beach",
+    "text": "We arrived early and had the beach almost to ourselves."
+  },
+  {
+    "id": "a2-40",
+    "level": "A2",
+    "title": "A missed bus",
+    "text": "I missed the bus, so I walked to the office."
+  },
+  {
+    "id": "a2-41",
+    "level": "A2",
+    "title": "The new recipe",
+    "text": "The soup tasted better after I added some herbs."
+  },
+  {
+    "id": "a2-42",
+    "level": "A2",
+    "title": "A kind message",
+    "text": "Her message made me feel much better."
+  },
+  {
+    "id": "a2-43",
+    "level": "A2",
+    "title": "The school concert",
+    "text": "My parents came to hear me play the piano."
+  },
+  {
+    "id": "a2-44",
+    "level": "A2",
+    "title": "A full suitcase",
+    "text": "I had to sit on my suitcase to close it."
+  },
+  {
+    "id": "a2-45",
+    "level": "A2",
+    "title": "The garden party",
+    "text": "We brought a cake to our neighbours’ party."
+  },
+  {
+    "id": "a2-46",
+    "level": "A2",
+    "title": "A useful map",
+    "text": "The map showed us a shorter route."
+  },
+  {
+    "id": "a2-47",
+    "level": "A2",
+    "title": "The early flight",
+    "text": "We set two alarms so that we would not oversleep."
+  },
+  {
+    "id": "a2-48",
+    "level": "A2",
+    "title": "A long phone call",
+    "text": "We talked for nearly an hour."
+  },
+  {
+    "id": "a2-49",
+    "level": "A2",
+    "title": "The noisy street",
+    "text": "I closed the window because the traffic was loud."
+  },
+  {
+    "id": "a2-50",
+    "level": "A2",
+    "title": "A free afternoon",
+    "text": "If the weather stays fine, we will go cycling."
+  },
+  {
+    "id": "b1-04",
+    "level": "B1",
+    "title": "A missed opportunity",
+    "text": "I wish I had asked more questions during the interview."
+  },
+  {
+    "id": "b1-05",
+    "level": "B1",
+    "title": "The community garden",
+    "text": "Residents have been growing vegetables there for several years."
+  },
+  {
+    "id": "b1-06",
+    "level": "B1",
+    "title": "An unexpected guest",
+    "text": "We were just sitting down to dinner when the doorbell rang."
+  },
+  {
+    "id": "b1-07",
+    "level": "B1",
+    "title": "A useful conversation",
+    "text": "Talking to my manager helped me see the problem differently."
+  },
+  {
+    "id": "b1-08",
+    "level": "B1",
+    "title": "The evening class",
+    "text": "By the time I joined the course, the group had already started."
+  },
+  {
+    "id": "b1-09",
+    "level": "B1",
+    "title": "A difficult route",
+    "text": "Although the path was steep, everyone reached the top."
+  },
+  {
+    "id": "b1-10",
+    "level": "B1",
+    "title": "The old theatre",
+    "text": "The building was renovated after it had been closed for years."
+  },
+  {
+    "id": "b1-11",
+    "level": "B1",
+    "title": "A careful decision",
+    "text": "She compared the offers before choosing a new phone."
+  },
+  {
+    "id": "b1-12",
+    "level": "B1",
+    "title": "The noisy neighbours",
+    "text": "I spoke to them politely, and they turned the music down."
+  },
+  {
+    "id": "b1-13",
+    "level": "B1",
+    "title": "A change in routine",
+    "text": "Since I started cycling to work, I have felt more energetic."
+  },
+  {
+    "id": "b1-14",
+    "level": "B1",
+    "title": "The science fair",
+    "text": "Our project won a prize because we explained the results clearly."
+  },
+  {
+    "id": "b1-15",
+    "level": "B1",
+    "title": "A delayed reply",
+    "text": "He apologised for not answering sooner."
+  },
+  {
+    "id": "b1-16",
+    "level": "B1",
+    "title": "The shared office",
+    "text": "People can concentrate better when the room is not too noisy."
+  },
+  {
+    "id": "b1-17",
+    "level": "B1",
+    "title": "A weekend challenge",
+    "text": "We set off before sunrise and walked for six hours."
+  },
+  {
+    "id": "b1-18",
+    "level": "B1",
+    "title": "The lost document",
+    "text": "Fortunately, I had saved a copy on my computer."
+  },
+  {
+    "id": "b1-19",
+    "level": "B1",
+    "title": "An awkward moment",
+    "text": "I realised I had called the waiter by the wrong name."
+  },
+  {
+    "id": "b1-20",
+    "level": "B1",
+    "title": "A job interview",
+    "text": "She was nervous at first, but the interviewer made her feel comfortable."
+  },
+  {
+    "id": "b1-21",
+    "level": "B1",
+    "title": "The local festival",
+    "text": "The event attracts visitors from neighbouring towns."
+  },
+  {
+    "id": "b1-22",
+    "level": "B1",
+    "title": "A broken heater",
+    "text": "We called the landlord as soon as we noticed the problem."
+  },
+  {
+    "id": "b1-23",
+    "level": "B1",
+    "title": "An online course",
+    "text": "I can study whenever I have some free time."
+  },
+  {
+    "id": "b1-24",
+    "level": "B1",
+    "title": "The short film",
+    "text": "The ending was surprising, even though the clues were there."
+  },
+  {
+    "id": "b1-25",
+    "level": "B1",
+    "title": "A shared responsibility",
+    "text": "Everyone should do their part to keep the kitchen tidy."
+  },
+  {
+    "id": "b1-26",
+    "level": "B1",
+    "title": "The team meeting",
+    "text": "We agreed to review the plan again next month."
+  },
+  {
+    "id": "b1-27",
+    "level": "B1",
+    "title": "A family decision",
+    "text": "They decided to move after discussing it for several weeks."
+  },
+  {
+    "id": "b1-28",
+    "level": "B1",
+    "title": "The crowded market",
+    "text": "I found the stall I wanted by asking a shopkeeper for directions."
+  },
+  {
+    "id": "b1-29",
+    "level": "B1",
+    "title": "A useful experiment",
+    "text": "The results suggest that the new method saves time."
+  },
+  {
+    "id": "b1-30",
+    "level": "B1",
+    "title": "The unexpected bill",
+    "text": "I checked the details before contacting the company."
+  },
+  {
+    "id": "b1-31",
+    "level": "B1",
+    "title": "A train announcement",
+    "text": "Passengers were asked to use the other platform."
+  },
+  {
+    "id": "b1-32",
+    "level": "B1",
+    "title": "The new schedule",
+    "text": "The change means that I can finish work earlier on Fridays."
+  },
+  {
+    "id": "b1-33",
+    "level": "B1",
+    "title": "A memorable trip",
+    "text": "We got lost once, but that became our favourite part of the journey."
+  },
+  {
+    "id": "b1-34",
+    "level": "B1",
+    "title": "The wildlife centre",
+    "text": "Visitors can watch the birds without disturbing them."
+  },
+  {
+    "id": "b1-35",
+    "level": "B1",
+    "title": "A neighbour’s advice",
+    "text": "She recommended a plumber who had done excellent work for her."
+  },
+  {
+    "id": "b1-36",
+    "level": "B1",
+    "title": "An important deadline",
+    "text": "I broke the assignment into smaller tasks to finish it on time."
+  },
+  {
+    "id": "b1-37",
+    "level": "B1",
+    "title": "The first performance",
+    "text": "Although I forgot one line, the audience was very supportive."
+  },
+  {
+    "id": "b1-38",
+    "level": "B1",
+    "title": "A healthier habit",
+    "text": "Replacing my afternoon coffee with water has helped me sleep."
+  },
+  {
+    "id": "b1-39",
+    "level": "B1",
+    "title": "The rental flat",
+    "text": "We asked the owner to repair the leaking tap before we moved in."
+  },
+  {
+    "id": "b1-40",
+    "level": "B1",
+    "title": "A missed connection",
+    "text": "The first train was late, so I missed the connection in Leeds."
+  },
+  {
+    "id": "b1-41",
+    "level": "B1",
+    "title": "The book discussion",
+    "text": "We each chose a different character to talk about."
+  },
+  {
+    "id": "b1-42",
+    "level": "B1",
+    "title": "A local custom",
+    "text": "New visitors are often surprised by how late people eat dinner."
+  },
+  {
+    "id": "b1-43",
+    "level": "B1",
+    "title": "The charity event",
+    "text": "Volunteers had prepared everything before the guests arrived."
+  },
+  {
+    "id": "b1-44",
+    "level": "B1",
+    "title": "A confident speaker",
+    "text": "He slowed down and made eye contact with the audience."
+  },
+  {
+    "id": "b1-45",
+    "level": "B1",
+    "title": "The winter storm",
+    "text": "Several roads were closed while crews cleared the snow."
+  },
+  {
+    "id": "b1-46",
+    "level": "B1",
+    "title": "An old friend",
+    "text": "We picked up our conversation as if we had seen each other yesterday."
+  },
+  {
+    "id": "b1-47",
+    "level": "B1",
+    "title": "The recycling scheme",
+    "text": "More people joined after the council explained how it worked."
+  },
+  {
+    "id": "b1-48",
+    "level": "B1",
+    "title": "A careful explanation",
+    "text": "She used a simple example to make the idea easier to understand."
+  },
+  {
+    "id": "b1-49",
+    "level": "B1",
+    "title": "A new opportunity",
+    "text": "The position sounded interesting, so I decided to apply."
+  },
+  {
+    "id": "b1-50",
+    "level": "B1",
+    "title": "The final decision",
+    "text": "After considering both options, they chose to stay."
+  },
+  {
+    "id": "b2-04",
+    "level": "B2",
+    "title": "A shifting priority",
+    "text": "The company revised its priorities after customer feedback revealed a different need."
+  },
+  {
+    "id": "b2-05",
+    "level": "B2",
+    "title": "An overlooked detail",
+    "text": "Had we checked the figures earlier, we might have spotted the discrepancy."
+  },
+  {
+    "id": "b2-06",
+    "level": "B2",
+    "title": "A lasting impression",
+    "text": "Her thoughtful questions left a stronger impression than her polished presentation."
+  },
+  {
+    "id": "b2-07",
+    "level": "B2",
+    "title": "A public consultation",
+    "text": "Residents were invited to comment before the final design was approved."
+  },
+  {
+    "id": "b2-08",
+    "level": "B2",
+    "title": "The wider impact",
+    "text": "The policy could have consequences beyond the department that introduced it."
+  },
+  {
+    "id": "b2-09",
+    "level": "B2",
+    "title": "A cautious forecast",
+    "text": "Analysts expect demand to recover gradually, provided borrowing costs remain stable."
+  },
+  {
+    "id": "b2-10",
+    "level": "B2",
+    "title": "A matter of trust",
+    "text": "The team worked more effectively once responsibilities had been made explicit."
+  },
+  {
+    "id": "b2-11",
+    "level": "B2",
+    "title": "A practical compromise",
+    "text": "Neither side got everything it wanted, but both accepted the revised schedule."
+  },
+  {
+    "id": "b2-12",
+    "level": "B2",
+    "title": "An awkward transition",
+    "text": "The new system was introduced so quickly that several employees struggled to adapt."
+  },
+  {
+    "id": "b2-13",
+    "level": "B2",
+    "title": "A misleading headline",
+    "text": "The article offered a more nuanced account than its title suggested."
+  },
+  {
+    "id": "b2-14",
+    "level": "B2",
+    "title": "An uncertain outcome",
+    "text": "Even with careful planning, the result remained difficult to predict."
+  },
+  {
+    "id": "b2-15",
+    "level": "B2",
+    "title": "A promising approach",
+    "text": "The pilot scheme produced encouraging results without requiring additional staff."
+  },
+  {
+    "id": "b2-16",
+    "level": "B2",
+    "title": "A disputed claim",
+    "text": "The author supports the argument with evidence from several independent studies."
+  },
+  {
+    "id": "b2-17",
+    "level": "B2",
+    "title": "A modest investment",
+    "text": "The upgrade cost less than expected and reduced maintenance demands."
+  },
+  {
+    "id": "b2-18",
+    "level": "B2",
+    "title": "An unexpected setback",
+    "text": "A supplier’s delay forced the organisers to revise the launch date."
+  },
+  {
+    "id": "b2-19",
+    "level": "B2",
+    "title": "A complex issue",
+    "text": "The debate cannot be reduced to a simple choice between growth and conservation."
+  },
+  {
+    "id": "b2-20",
+    "level": "B2",
+    "title": "A careful distinction",
+    "text": "The report separates what the data demonstrate from what researchers infer."
+  },
+  {
+    "id": "b2-21",
+    "level": "B2",
+    "title": "A stronger case",
+    "text": "Her proposal became more persuasive after she addressed the likely objections."
+  },
+  {
+    "id": "b2-22",
+    "level": "B2",
+    "title": "An uneasy agreement",
+    "text": "They reached a settlement while acknowledging that important disagreements remained."
+  },
+  {
+    "id": "b2-23",
+    "level": "B2",
+    "title": "A changing landscape",
+    "text": "Independent publishers have adapted by building closer relationships with readers."
+  },
+  {
+    "id": "b2-24",
+    "level": "B2",
+    "title": "A reasonable concern",
+    "text": "Several residents questioned whether the benefits would justify the disruption."
+  },
+  {
+    "id": "b2-25",
+    "level": "B2",
+    "title": "A measured response",
+    "text": "The director acknowledged the criticism without making promises she could not keep."
+  },
+  {
+    "id": "b2-26",
+    "level": "B2",
+    "title": "A missed signal",
+    "text": "The early warning was overlooked because it appeared unrelated to the main issue."
+  },
+  {
+    "id": "b2-27",
+    "level": "B2",
+    "title": "A lasting solution",
+    "text": "Short-term fixes may ease the symptoms without addressing their underlying cause."
+  },
+  {
+    "id": "b2-28",
+    "level": "B2",
+    "title": "An ambitious target",
+    "text": "The organisation is unlikely to meet its target unless recruitment accelerates."
+  },
+  {
+    "id": "b2-29",
+    "level": "B2",
+    "title": "A competing explanation",
+    "text": "The same pattern could be explained by changes in reporting practices."
+  },
+  {
+    "id": "b2-30",
+    "level": "B2",
+    "title": "A difficult trade-off",
+    "text": "Reducing costs may improve efficiency while limiting access for some users."
+  },
+  {
+    "id": "b2-31",
+    "level": "B2",
+    "title": "A quiet transformation",
+    "text": "Over time, digital tools have changed how small teams coordinate their work."
+  },
+  {
+    "id": "b2-32",
+    "level": "B2",
+    "title": "A careful review",
+    "text": "The committee postponed its decision until the financial assumptions were checked."
+  },
+  {
+    "id": "b2-33",
+    "level": "B2",
+    "title": "An unexpected benefit",
+    "text": "The redesign made the site easier to navigate as well as more visually appealing."
+  },
+  {
+    "id": "b2-34",
+    "level": "B2",
+    "title": "A fragile recovery",
+    "text": "The sector has improved, although many smaller firms remain vulnerable."
+  },
+  {
+    "id": "b2-35",
+    "level": "B2",
+    "title": "A persuasive account",
+    "text": "The documentary combines personal testimony with a broader historical perspective."
+  },
+  {
+    "id": "b2-36",
+    "level": "B2",
+    "title": "A revised estimate",
+    "text": "Once transport costs were included, the project appeared less affordable."
+  },
+  {
+    "id": "b2-37",
+    "level": "B2",
+    "title": "A shared objective",
+    "text": "The partners agreed on the goal, even though they preferred different methods."
+  },
+  {
+    "id": "b2-38",
+    "level": "B2",
+    "title": "A subtle distinction",
+    "text": "Being available at all times is not the same as being consistently productive."
+  },
+  {
+    "id": "b2-39",
+    "level": "B2",
+    "title": "A gradual decline",
+    "text": "Attendance fell steadily after the service moved to a less convenient location."
+  },
+  {
+    "id": "b2-40",
+    "level": "B2",
+    "title": "A careful negotiation",
+    "text": "Both parties made concessions to avoid a prolonged legal dispute."
+  },
+  {
+    "id": "b2-41",
+    "level": "B2",
+    "title": "An incomplete picture",
+    "text": "The survey captures current opinions but says little about how they may change."
+  },
+  {
+    "id": "b2-42",
+    "level": "B2",
+    "title": "A welcome improvement",
+    "text": "The revised process has reduced errors without slowing down routine work."
+  },
+  {
+    "id": "b2-43",
+    "level": "B2",
+    "title": "A contested proposal",
+    "text": "Opponents argued that the plan had been developed without sufficient public input."
+  },
+  {
+    "id": "b2-44",
+    "level": "B2",
+    "title": "A useful framework",
+    "text": "The model helps researchers compare cases that would otherwise seem unrelated."
+  },
+  {
+    "id": "b2-45",
+    "level": "B2",
+    "title": "An unintended effect",
+    "text": "The discount increased sales but also encouraged customers to delay future purchases."
+  },
+  {
+    "id": "b2-46",
+    "level": "B2",
+    "title": "A difficult adjustment",
+    "text": "Staff needed time to adapt to a schedule that changed from week to week."
+  },
+  {
+    "id": "b2-47",
+    "level": "B2",
+    "title": "An informed choice",
+    "text": "Customers can make better decisions when fees and conditions are explained clearly."
+  },
+  {
+    "id": "b2-48",
+    "level": "B2",
+    "title": "A broader perspective",
+    "text": "Looking beyond quarterly results revealed a more sustainable pattern of growth."
+  },
+  {
+    "id": "b2-49",
+    "level": "B2",
+    "title": "A cautious endorsement",
+    "text": "The reviewers supported the proposal, subject to several safeguards."
+  },
+  {
+    "id": "b2-50",
+    "level": "B2",
+    "title": "A stronger connection",
+    "text": "Regular feedback helped the designers understand how people used the product."
+  },
+  {
+    "id": "c1-04",
+    "level": "C1",
+    "title": "The limits of prediction",
+    "text": "Forecasts are most useful when their assumptions are made explicit."
+  },
+  {
+    "id": "c1-05",
+    "level": "C1",
+    "title": "An evidential gap",
+    "text": "The available findings are suggestive, but they do not establish a causal relationship."
+  },
+  {
+    "id": "c1-06",
+    "level": "C1",
+    "title": "A qualified conclusion",
+    "text": "The evidence supports a narrower claim than the authors initially proposed."
+  },
+  {
+    "id": "c1-07",
+    "level": "C1",
+    "title": "Institutional memory",
+    "text": "When experienced staff leave, organisations may lose knowledge that was never documented."
+  },
+  {
+    "id": "c1-08",
+    "level": "C1",
+    "title": "The cost of convenience",
+    "text": "Features designed to save time can introduce dependencies that are difficult to reverse."
+  },
+  {
+    "id": "c1-09",
+    "level": "C1",
+    "title": "A shifting consensus",
+    "text": "What now appears self-evident emerged from years of dispute and revision."
+  },
+  {
+    "id": "c1-10",
+    "level": "C1",
+    "title": "A matter of interpretation",
+    "text": "The figures are not inherently contradictory; they answer different questions."
+  },
+  {
+    "id": "c1-11",
+    "level": "C1",
+    "title": "An uneven transition",
+    "text": "The reform delivered clear benefits in some regions while imposing new burdens elsewhere."
+  },
+  {
+    "id": "c1-12",
+    "level": "C1",
+    "title": "The language of policy",
+    "text": "Broad commitments can conceal substantial disagreement over practical implementation."
+  },
+  {
+    "id": "c1-13",
+    "level": "C1",
+    "title": "A more precise account",
+    "text": "The revised description distinguishes correlation from the mechanisms that might explain it."
+  },
+  {
+    "id": "c1-14",
+    "level": "C1",
+    "title": "An unresolved tension",
+    "text": "The institution seeks both consistency of standards and sensitivity to local circumstances."
+  },
+  {
+    "id": "c1-15",
+    "level": "C1",
+    "title": "The value of restraint",
+    "text": "A persuasive analysis sometimes depends on acknowledging what cannot be known."
+  },
+  {
+    "id": "c1-16",
+    "level": "C1",
+    "title": "A qualified endorsement",
+    "text": "The panel approved the approach, while recommending safeguards against foreseeable misuse."
+  },
+  {
+    "id": "c1-17",
+    "level": "C1",
+    "title": "An inherited framework",
+    "text": "The categories we use to describe a problem can shape the solutions we consider."
+  },
+  {
+    "id": "c1-18",
+    "level": "C1",
+    "title": "A consequential omission",
+    "text": "Leaving out the maintenance costs made the initial estimate appear artificially low."
+  },
+  {
+    "id": "c1-19",
+    "level": "C1",
+    "title": "A contested legacy",
+    "text": "The reform is remembered differently by those who benefited and those who bore its costs."
+  },
+  {
+    "id": "c1-20",
+    "level": "C1",
+    "title": "The burden of proof",
+    "text": "Those advancing an extraordinary claim must provide evidence proportionate to it."
+  },
+  {
+    "id": "c1-21",
+    "level": "C1",
+    "title": "An unstable measure",
+    "text": "A metric designed for comparison may become misleading when people begin optimising for it."
+  },
+  {
+    "id": "c1-22",
+    "level": "C1",
+    "title": "A distinction in scope",
+    "text": "The study examines access to services rather than the quality of the outcomes they produce."
+  },
+  {
+    "id": "c1-23",
+    "level": "C1",
+    "title": "A durable principle",
+    "text": "The policy has changed repeatedly, but its underlying commitment has remained intact."
+  },
+  {
+    "id": "c1-24",
+    "level": "C1",
+    "title": "An implicit assumption",
+    "text": "The argument presumes that demand will remain constant as prices rise."
+  },
+  {
+    "id": "c1-25",
+    "level": "C1",
+    "title": "A strategic ambiguity",
+    "text": "The wording allowed negotiators to reach agreement without resolving their central dispute."
+  },
+  {
+    "id": "c1-26",
+    "level": "C1",
+    "title": "A provisional judgment",
+    "text": "Until the independent review is complete, any firm conclusion would be premature."
+  },
+  {
+    "id": "c1-27",
+    "level": "C1",
+    "title": "The dynamics of trust",
+    "text": "Confidence is difficult to rebuild when explanations arrive only after decisions have been made."
+  },
+  {
+    "id": "c1-28",
+    "level": "C1",
+    "title": "A cumulative effect",
+    "text": "Small procedural delays can become significant when repeated across an entire system."
+  },
+  {
+    "id": "c1-29",
+    "level": "C1",
+    "title": "A practical limitation",
+    "text": "The method is rigorous, although its data requirements restrict wider application."
+  },
+  {
+    "id": "c1-30",
+    "level": "C1",
+    "title": "An overlooked incentive",
+    "text": "The scheme rewards the number of cases processed rather than the quality of their resolution."
+  },
+  {
+    "id": "c1-31",
+    "level": "C1",
+    "title": "A broader implication",
+    "text": "If the pattern holds elsewhere, the findings may require a reassessment of current guidance."
+  },
+  {
+    "id": "c1-32",
+    "level": "C1",
+    "title": "The appearance of neutrality",
+    "text": "A supposedly neutral framework can still privilege certain interests over others."
+  },
+  {
+    "id": "c1-33",
+    "level": "C1",
+    "title": "A conditional benefit",
+    "text": "The intervention is likely to help, provided that support continues beyond the pilot phase."
+  },
+  {
+    "id": "c1-34",
+    "level": "C1",
+    "title": "A layered explanation",
+    "text": "The outcome reflects several interacting pressures rather than a single decisive cause."
+  },
+  {
+    "id": "c1-35",
+    "level": "C1",
+    "title": "An alternative reading",
+    "text": "The silence may indicate uncertainty rather than agreement with the proposal."
+  },
+  {
+    "id": "c1-36",
+    "level": "C1",
+    "title": "The resilience of a system",
+    "text": "A robust institution can absorb local failures without allowing them to become systemic."
+  },
+  {
+    "id": "c1-37",
+    "level": "C1",
+    "title": "A question of legitimacy",
+    "text": "Public acceptance depends partly on whether the process is seen as fair."
+  },
+  {
+    "id": "c1-38",
+    "level": "C1",
+    "title": "A narrow mandate",
+    "text": "The commission was asked to assess feasibility, not to decide whether the project was desirable."
+  },
+  {
+    "id": "c1-39",
+    "level": "C1",
+    "title": "An asymmetric risk",
+    "text": "The potential gains are widely shared, whereas the costs fall on a relatively small group."
+  },
+  {
+    "id": "c1-40",
+    "level": "C1",
+    "title": "A changing baseline",
+    "text": "Improvements look substantial when measured against a recent crisis, but modest against longer trends."
+  },
+  {
+    "id": "c1-41",
+    "level": "C1",
+    "title": "A methodological caveat",
+    "text": "Because participation was voluntary, the sample may overrepresent those with strong opinions."
+  },
+  {
+    "id": "c1-42",
+    "level": "C1",
+    "title": "The limits of analogy",
+    "text": "The comparison is illuminating up to a point, but the two cases differ in crucial respects."
+  },
+  {
+    "id": "c1-43",
+    "level": "C1",
+    "title": "A strategic reassessment",
+    "text": "Faced with weaker demand, the board reconsidered the expansion it had approved months earlier."
+  },
+  {
+    "id": "c1-44",
+    "level": "C1",
+    "title": "The durability of evidence",
+    "text": "A conclusion becomes more credible when independent methods produce comparable results."
+  },
+  {
+    "id": "c1-45",
+    "level": "C1",
+    "title": "An institutional trade-off",
+    "text": "Central oversight can ensure consistency, yet it may leave little room for local judgment."
+  },
+  {
+    "id": "c1-46",
+    "level": "C1",
+    "title": "A misplaced certainty",
+    "text": "The confidence of the presentation exceeded what the underlying data could support."
+  },
+  {
+    "id": "c1-47",
+    "level": "C1",
+    "title": "The distribution of risk",
+    "text": "Responsibility should be assigned to those best placed to anticipate and reduce potential harm."
+  },
+  {
+    "id": "c1-48",
+    "level": "C1",
+    "title": "A consequential distinction",
+    "text": "Treating absence of evidence as evidence of absence can lead to unwarranted certainty."
+  },
+  {
+    "id": "c1-49",
+    "level": "C1",
+    "title": "A retrospective account",
+    "text": "With hindsight, several minor warnings appear more significant than they seemed at the time."
+  },
+  {
+    "id": "c1-50",
+    "level": "C1",
+    "title": "An evolving standard",
+    "text": "Professional expectations develop as new evidence changes what competent practice requires."
+  }
+]

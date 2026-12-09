@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d14">
+  <title>SHADOW//SIGNAL — English listening lab</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Shadow Signal, главная">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span class="brand-name">SHADOW<span>//</span>SIGNAL</span>
+      </a>
+      <div class="topbar-right">
+        <div id="engine-status" class="engine-status"><span class="status-light"></span><span>Проверяю движок…</span></div>
+        <button id="add-phrase" class="button button-quiet" type="button"><span class="plus">＋</span> Своя фраза</button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span> АНГЛИЙСКИЙ SHADOWING</p>
+          <h1>Поймай фразу.<br><span>Разбери сигнал.</span></h1>
+          <p class="hero-text">Сначала слушай. Потом повтори в микрофон и посмотри, какие слова удалось разобрать.</p>
+          <div class="hero-meta"><span class="meta-icon">⌁</span> 250 фраз <i></i> уровни A1—C1</div>
+        </div>
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+          <div class="orbit-core"><span class="core-cross">✳</span><span class="core-label">AUDIO<br>INPUT</span></div>
+          <span class="orbit-tag tag-one">REC 01</span><span class="orbit-tag tag-two">SPEECH AI</span>
+          <span class="orbit-tick tick-one"></span><span class="orbit-tick tick-two"></span>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Тренировка">
+        <aside class="sidebar">
+          <div class="section-label">КАНАЛЫ <span>01 — 05</span></div>
+          <div id="level-list" class="level-list" role="group" aria-label="Уровень английского"></div>
+          <div class="sidebar-rule"></div>
+          <div class="section-label">СЕССИЯ</div>
+          <div class="session-card">
+            <div class="session-top"><span class="session-icon">◉</span><span id="session-date">СЕГОДНЯ</span></div>
+            <strong id="session-count">0 <small>фраз</small></strong>
+            <div class="session-track"><span id="session-bar"></span></div>
+            <p>Пять минут практики — уже хороший старт.</p>
+          </div>
+          <div class="practice-note"><span class="lock-icon">◉</span><span><b>ПРАКТИКА РЕЧИ</b><br>Слушай, повторяй, замечай прогресс.</span></div>
+        </aside>
+
+        <section class="lesson-panel">
+          <div class="lesson-heading">
+            <div><p class="eyebrow lesson-kicker"><span class="tiny-square"></span> ПОЛОСА <span id="current-level-label">A1</span></p><h2 id="lesson-title">Загружаю фразы…</h2></div>
+            <div class="phrase-counter"><span id="phrase-index">01</span><span class="counter-slash">/</span><span id="phrase-total">05</span></div>
+          </div>
+
+          <div class="phrase-card" id="phrase-card">
+            <div class="wave-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="phrase-card-body">
+              <div class="listen-line"><span class="listen-label"><span class="sound-bars"><i></i><i></i><i></i></span> ФРАЗА СКРЫТА ДО ПРОСЛУШИВАНИЯ</span><span class="listen-time" id="listen-time">— SEC</span></div>
+              <div id="word-display" class="word-display" aria-live="polite"></div>
+              <p id="coach-message" class="coach-message">Надень наушники, включи фразу и улови ритм речи.</p>
+              <div class="phrase-actions">
+                <button id="listen-button" class="button button-primary" type="button"><span class="play-icon">▶</span> Слушать фразу</button>
+                <button id="record-button" class="button button-record" type="button" disabled><span class="mic-icon">●</span> Записать повтор</button>
+                <button id="reveal-button" class="button button-quiet" type="button">Показать текст</button>
+              </div>
+              <div id="recording-meter" class="recording-meter" hidden><span class="rec-indicator"></span><span>ИДЁТ ЗАПИСЬ</span><span id="recording-timer">00:00</span><span class="meter-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+              <div id="result-panel" class="result-panel" hidden>
+                <div class="result-head"><span id="result-title">СИГНАЛ ПРИНЯТ</span><span id="result-score"></span></div>
+                <div id="result-words" class="result-words"></div>
+                <p id="heard-text" class="heard-text"></p>
+              </div>
+            </div>
+            <div class="card-corner corner-tl"></div><div class="card-corner corner-br"></div>
+          </div>
+
+          <div class="lesson-footer">
+            <div class="playback-control"><span class="control-label">СКОРОСТЬ</span><div class="speed-options" role="group" aria-label="Скорость воспроизведения"><button type="button" data-speed="0.75">0.75×</button><button type="button" data-speed="0.9">0.9×</button><button type="button" class="selected" data-speed="1">1×</button></div></div>
+            <div class="navigation"><button id="previous-button" class="nav-button" type="button" aria-label="Предыдущая фраза">←</button><button id="next-button" class="button button-next" type="button">Следующая фраза <span>→</span></button></div>
+          </div>
+        </section>
+      </section>
+    </main>
+    <footer><span>SHADOW//SIGNAL <b>v0.1</b></span><span>LISTEN • REPEAT • IMPROVE</span></footer>
+  </div>
+
+  <dialog id="phrase-dialog" class="phrase-dialog">
+    <form method="dialog"><button class="dialog-close" aria-label="Закрыть">×</button></form>
+    <p class="eyebrow"><span class="tiny-square"></span> СОЗДАТЬ КАНАЛ</p>
+    <h2>Добавь свою фразу</h2>
+    <p class="dialog-copy">Добавленная фраза появится в канале «Мои фразы».</p>
+    <label for="custom-title">Название</label><input id="custom-title" maxlength="50" placeholder="Например, из любимого сериала">
+    <label for="custom-text">Фраза на английском</label><textarea id="custom-text" maxlength="300" rows="3" placeholder="Type an English sentence here."></textarea>
+    <div class="dialog-actions"><button id="save-custom" class="button button-primary" type="button">Сохранить фразу →</button></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
