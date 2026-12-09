@@ -137,6 +137,18 @@ class Handler(BaseHTTPRequestHandler):
             except OSError:
                 self.send_json(500, {"error": "Не удалось прочитать список фраз."})
             return
+        if path == "/api/real-phrases":
+            try:
+                body = (ROOT / "data" / "real_phrases.json").read_bytes()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Content-Length", str(len(body)))
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                self.wfile.write(body)
+            except OSError:
+                self.send_json(500, {"error": "Не удалось прочитать список записей."})
+            return
         if path == "/":
             path = "/index.html"
         candidate = (ROOT / path.lstrip("/")).resolve()
@@ -152,6 +164,7 @@ class Handler(BaseHTTPRequestHandler):
             ".css": "text/css; charset=utf-8",
             ".js": "text/javascript; charset=utf-8",
             ".json": "application/json; charset=utf-8",
+            ".mp3": "audio/mpeg",
             ".svg": "image/svg+xml",
         }.get(suffix, "application/octet-stream")
         body = candidate.read_bytes()
@@ -193,9 +206,10 @@ class Handler(BaseHTTPRequestHandler):
             segments, info = model.transcribe(
                 temp_path,
                 language="en",
-                beam_size=3,
+                beam_size=5,
                 vad_filter=True,
                 condition_on_previous_text=False,
+                initial_prompt="English speech. Transcribe the exact words that were spoken.",
             )
             transcript = " ".join(segment.text.strip() for segment in segments).strip()
             self.send_json(200, {

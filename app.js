@@ -3,8 +3,13 @@ const LEVELS = ["A1", "A2", "B1", "B2", "C1"];
 const STORAGE = { progress: "shadow-signal.progress.v1", custom: "shadow-signal.custom.v1" };
 
 let catalog = [];
+let realPhrases = [];
+let practiceMode = "ai";
 let selectedLevel = "A1";
 let phraseIndex = 0;
+let phraseOrders = new Map();
+let failedAttempts = 0;
+const REVEAL_AFTER_FAILURES = 5;
 let selectedSpeed = 1;
 let mediaRecorder = null;
 let mediaStream = null;
@@ -25,7 +30,22 @@ function safeRead(key, fallback) {
 }
 function customPhrases() { return safeRead(STORAGE.custom, []); }
 function progressData() { return safeRead(STORAGE.progress, {}); }
-function activePhrases() { return catalog.filter(item => item.level === selectedLevel); }
+function shuffled(items) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+function activePhrases() {
+  const key = `${practiceMode}:${selectedLevel}`;
+  if (!phraseOrders.has(key)) {
+    const source = practiceMode === "real" ? realPhrases : catalog;
+    phraseOrders.set(key, shuffled(source.filter(item => item.level === selectedLevel)));
+  }
+  return phraseOrders.get(key);
+}
 function phrase() { return activePhrases()[phraseIndex] || activePhrases()[0]; }
 function escapeText(value) {
   return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
@@ -68,9 +88,13 @@ async function checkEngine() {
 function renderLevels() {
   const parent = $("#level-list");
   parent.replaceChildren();
-  const counts = Object.fromEntries([...LEVELS, "CUSTOM"].map(level => [level, catalog.filter(item => item.level === level).length]));
+  const counts = Object.fromEntries([...LEVELS, "CUSTOM"].map(level => [
+    level,
+    catalog.filter(item => item.level === level).length
+      + (level === "CUSTOM" ? 0 : realPhrases.filter(item => item.level === level).length),
+  ]));
   const items = [...LEVELS];
-  if (counts.CUSTOM) items.push("CUSTOM");
+  if (practiceMode === "ai" && counts.CUSTOM) items.push("CUSTOM");
   items.forEach((level, index) => {
     const button = document.createElement("button");
     button.type = "button";
@@ -93,11 +117,24 @@ function renderPhrase() {
   const item = phrase();
   if (!item) return;
   const words = tokens(item.text);
-  $("#lesson-title").textContent = item.title;
+  $("#lesson-title").textContent = practiceMode === "real" ? "Real Speaker Recording" : item.title;
   $("#current-level-label").textContent = item.level === "CUSTOM" ? "MY" : item.level;
   $("#phrase-index").textContent = String(phraseIndex + 1).padStart(2, "0");
   $("#phrase-total").textContent = String(activePhrases().length).padStart(2, "0");
   $("#listen-time").textContent = `~${Math.max(2, Math.ceil(words.length * 0.37))} SEC`;
+  const credit = $("#source-credit");
+  if (practiceMode === "real") {
+    const licenseSlug = item.license === "CC0 1.0" ? "publicdomain/zero" : `licenses/${item.license.replace(/^CC /, "").replace(/\s+\d+\.\d+$/, "").toLowerCase().replaceAll(" ", "-")}`;
+    const version = item.license.match(/\d+\.\d+/)?.[0] || "1.0";
+    const licenseUrl = `https://creativecommons.org/${licenseSlug}/${version}/`;
+    const speakerUrl = item.attribution_url || `https://tatoeba.org/en/user/profile/${encodeURIComponent(item.speaker)}`;
+    credit.innerHTML = `Запись: <a href="${escapeText(speakerUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(item.speaker)}</a> · <a href="${escapeText(licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(item.license)}</a> · Tatoeba`;
+    credit.hidden = false;
+  } else {
+    credit.replaceChildren();
+    credit.hidden = true;
+  }
+  $("#add-phrase").hidden = practiceMode !== "ai";
   const display = $("#word-display");
   display.replaceChildren();
   words.forEach((word, index) => {
@@ -116,9 +153,13 @@ function renderPhrase() {
   $("#record-button").disabled = !status?.ok;
   $("#record-button").classList.remove("recording");
   $("#record-button").innerHTML = '<span class="mic-icon">●</span> Записать повтор';
-  $("#listen-button").disabled = !status?.tts_ok;
+  $("#listen-button").disabled = practiceMode === "ai" && !status?.tts_ok;
+  $("#listen-button").innerHTML = practiceMode === "real"
+    ? '<span class="play-icon">▶</span> Слушать запись'
+    : '<span class="play-icon">▶</span> Слушать фразу';
   heardPhrase = false;
   revealed = false;
+  failedAttempts = 0;
   learnedWords = new Set();
   if (phrasePlayer) phrasePlayer.pause();
 }
@@ -137,18 +178,29 @@ function revealPhrase() {
 }
 
 async function speakPhrase() {
+  const button = $("#listen-button");
+  const item = phrase();
+  if (practiceMode === "real") {
+    button.disabled = true;
+    await playPhraseAudio(button, `/data/real_speakers/${encodeURIComponent(item.audio)}`);
+    return;
+  }
   if (!status?.tts_ok) {
     showToast("Не найден движок озвучивания. Перезапусти ./run.sh.");
     return;
   }
-  const button = $("#listen-button");
   button.disabled = true;
+  const audioMatchesPhrase = phraseAudioUrl && phraseAudioText === item.text && phraseAudioSpeed === selectedSpeed;
+  if (audioMatchesPhrase) {
+    await playPhraseAudio(button);
+    return;
+  }
   $("#coach-message").textContent = status.tts_ready ? "Готовлю фразу для прослушивания…" : "Загружаю и подготавливаю голос. Это может занять несколько минут…";
   try {
     const response = await fetch("/api/speak", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text: phrase().text, speed: selectedSpeed }),
+      body: JSON.stringify({ text: item.text, speed: selectedSpeed }),
     });
     if (!response.ok) {
       const error = await response.json();
@@ -157,29 +209,46 @@ async function speakPhrase() {
     const audio = new Blob([await response.arrayBuffer()], { type: "audio/wav" });
     if (phraseAudioUrl) URL.revokeObjectURL(phraseAudioUrl);
     phraseAudioUrl = URL.createObjectURL(audio);
-    phrasePlayer = new Audio(phraseAudioUrl);
-    phrasePlayer.onplay = () => {
-      $("#phrase-card").classList.add("listening");
-      $("#coach-message").textContent = "Слушай связную речь целиком. Не пытайся переводить каждое слово.";
-    };
+    phraseAudioText = item.text;
+    phraseAudioSpeed = selectedSpeed;
+    await playPhraseAudio(button);
+  } catch (error) {
+    button.disabled = false;
+    $("#coach-message").textContent = error.message;
+    showToast(error.message);
+  }
+}
+
+let phraseAudioText = null;
+let phraseAudioSpeed = null;
+function playPhraseAudio(button = $("#listen-button"), source = phraseAudioUrl) {
+  phrasePlayer = new Audio(source);
+  if (practiceMode === "real") phrasePlayer.playbackRate = selectedSpeed;
+  phrasePlayer.onplay = () => {
+    $("#phrase-card").classList.add("listening");
+    $("#coach-message").textContent = "Слушай связную речь целиком. Не пытайся переводить каждое слово.";
+  };
+  return new Promise(resolve => {
     phrasePlayer.onended = () => {
       $("#phrase-card").classList.remove("listening");
       button.disabled = false;
       heardPhrase = true;
       $("#record-button").disabled = !status?.ok;
       if (!revealed) $("#coach-message").textContent = "Теперь попробуй повторить фразу. Текст пока скрыт.";
+      resolve();
     };
     phrasePlayer.onerror = () => {
       $("#phrase-card").classList.remove("listening");
       button.disabled = false;
       $("#coach-message").textContent = "Не удалось воспроизвести звук.";
+      resolve();
     };
-    await phrasePlayer.play();
-  } catch (error) {
-    button.disabled = false;
-    $("#coach-message").textContent = error.message;
-    showToast(error.message);
-  }
+    phrasePlayer.play().catch(error => {
+      button.disabled = false;
+      $("#coach-message").textContent = error.message || "Не удалось воспроизвести звук.";
+      resolve();
+    });
+  });
 }
 
 function setRecordingUI(active) {
@@ -273,9 +342,10 @@ async function processRecording() {
       const detail = result.detail ? ` ${result.detail}` : "";
       throw new Error(`${result.error || "Ошибка распознавания."}${detail}`);
     }
-    showResult(result.text || "", result.model);
+    const phraseCorrect = showResult(result.text || "", result.model);
+    if (!phraseCorrect) await speakPhrase();
   } catch (error) {
-    $("#reveal-button").disabled = false;
+    $("#reveal-button").disabled = failedAttempts < REVEAL_AFTER_FAILURES;
     $("#coach-message").textContent = error.message || "Ошибка распознавания.";
     showToast(error.message || "Не удалось распознать речь.");
   } finally {
@@ -322,6 +392,8 @@ function showResult(text, modelName) {
     if (state === "correct") learnedWords.add(index);
   });
   const phraseCorrect = aligned.states.every(state => state === "correct") && aligned.extras.length === 0;
+  if (phraseCorrect) failedAttempts = 0;
+  else failedAttempts += 1;
   const target = $("#result-words");
   target.replaceChildren(...expected.map((word, index) => {
     const chip = document.createElement("span");
@@ -335,12 +407,12 @@ function showResult(text, modelName) {
   $("#result-score").textContent = `${correct} / ${expected.length} СЛОВ · ${percent}%`;
   $("#heard-text").textContent = phraseCorrect
     ? "Отлично — вся фраза распознана правильно."
-    : `${correct} слов распознано верно. Остальные слова откроются, когда ты произнесёшь их правильно.`;
+    : `${correct} слов распознано верно. ${failedAttempts < REVEAL_AFTER_FAILURES ? `Попытка ${failedAttempts} из ${REVEAL_AFTER_FAILURES}; текст откроется после пятой неудачи.` : "После пяти неудачных попыток можно посмотреть полный текст."}`;
   $("#result-panel").hidden = false;
   $("#coach-message").textContent = phraseCorrect
     ? "Фраза получилась. Переходи к следующей или повтори её ещё раз."
     : "Зелёные слова совпали. Остальные пока скрыты — попробуй фразу ещё раз.";
-  $("#reveal-button").disabled = !phraseCorrect;
+  $("#reveal-button").disabled = !phraseCorrect && failedAttempts < REVEAL_AFTER_FAILURES;
   $("#word-display").replaceChildren(...expected.map((word, index) => {
     const chip = document.createElement("span");
     const visible = phraseCorrect || learnedWords.has(index);
@@ -351,6 +423,7 @@ function showResult(text, modelName) {
   }));
   if (phraseCorrect) revealed = true;
   incrementProgress();
+  return phraseCorrect;
 }
 
 function incrementProgress() {
@@ -390,6 +463,7 @@ function resetPhrase() {
 }
 
 function addCustomPhrase() {
+  if (practiceMode !== "ai") return;
   const title = $("#custom-title").value.trim() || "Моя фраза";
   const text = $("#custom-text").value.trim();
   if (tokens(text).length < 3) {
@@ -401,8 +475,11 @@ function addCustomPhrase() {
   items.push(item);
   try { localStorage.setItem(STORAGE.custom, JSON.stringify(items)); } catch { showToast("Не удалось сохранить фразу в браузере."); return; }
   catalog.push(item);
+  const customKey = "ai:CUSTOM";
+  const customOrder = phraseOrders.get(customKey) || [];
+  phraseOrders.set(customKey, [...customOrder, item]);
   selectedLevel = "CUSTOM";
-  phraseIndex = items.length - 1;
+  phraseIndex = phraseOrders.get(customKey).length - 1;
   $("#phrase-dialog").close();
   $("#custom-title").value = "";
   $("#custom-text").value = "";
@@ -420,6 +497,8 @@ function changePhrase(delta) {
 }
 
 function setupEvents() {
+  $("#mode-ai").addEventListener("click", () => changePracticeMode("ai"));
+  $("#mode-real").addEventListener("click", () => changePracticeMode("real"));
   $("#listen-button").addEventListener("click", speakPhrase);
   $("#record-button").addEventListener("click", beginRecording);
   $("#reveal-button").addEventListener("click", revealPhrase);
@@ -436,6 +515,20 @@ function setupEvents() {
   });
 }
 
+function changePracticeMode(mode) {
+  if (practiceMode === mode || recordingProcessing || mediaRecorder?.state === "recording") return;
+  practiceMode = mode;
+  selectedLevel = LEVELS.includes(selectedLevel) ? selectedLevel : "A1";
+  phraseIndex = 0;
+  resetPhrase();
+  $("#mode-ai").classList.toggle("selected", mode === "ai");
+  $("#mode-real").classList.toggle("selected", mode === "real");
+  $("#mode-ai").setAttribute("aria-pressed", String(mode === "ai"));
+  $("#mode-real").setAttribute("aria-pressed", String(mode === "real"));
+  renderLevels();
+  renderPhrase();
+}
+
 async function init() {
   setupEvents();
   renderProgress();
@@ -443,6 +536,7 @@ async function init() {
   try {
     catalog = await fetch("/api/phrases", { cache: "no-store" }).then(response => response.json());
     catalog = [...catalog, ...customPhrases()];
+    realPhrases = await fetch("/api/real-phrases", { cache: "no-store" }).then(response => response.json());
     renderLevels();
     renderPhrase();
   } catch {

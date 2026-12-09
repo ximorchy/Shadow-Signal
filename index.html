@@ -28,7 +28,7 @@
           <p class="eyebrow"><span class="live-dot"></span> АНГЛИЙСКИЙ SHADOWING</p>
           <h1>Поймай фразу.<br><span>Разбери сигнал.</span></h1>
           <p class="hero-text">Сначала слушай. Потом повтори в микрофон и посмотри, какие слова удалось разобрать.</p>
-          <div class="hero-meta"><span class="meta-icon">⌁</span> 250 фраз <i></i> уровни A1—C1</div>
+          <div class="hero-meta"><span class="meta-icon">⌁</span> 500 записей <i></i> 250 AI · 250 спикеров</div>
         </div>
         <div class="hero-orbit" aria-hidden="true">
           <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
@@ -59,12 +59,18 @@
             <div class="phrase-counter"><span id="phrase-index">01</span><span class="counter-slash">/</span><span id="phrase-total">05</span></div>
           </div>
 
+          <div class="voice-mode" role="group" aria-label="Голос для практики">
+            <button id="mode-ai" class="selected" type="button" aria-pressed="true">AI-голос</button>
+            <button id="mode-real" type="button" aria-pressed="false">Реальные спикеры</button>
+          </div>
+
           <div class="phrase-card" id="phrase-card">
             <div class="wave-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
             <div class="phrase-card-body">
               <div class="listen-line"><span class="listen-label"><span class="sound-bars"><i></i><i></i><i></i></span> ФРАЗА СКРЫТА ДО ПРОСЛУШИВАНИЯ</span><span class="listen-time" id="listen-time">— SEC</span></div>
               <div id="word-display" class="word-display" aria-live="polite"></div>
               <p id="coach-message" class="coach-message">Надень наушники, включи фразу и улови ритм речи.</p>
+              <p id="source-credit" class="source-credit" hidden></p>
               <div class="phrase-actions">
                 <button id="listen-button" class="button button-primary" type="button"><span class="play-icon">▶</span> Слушать фразу</button>
                 <button id="record-button" class="button button-record" type="button" disabled><span class="mic-icon">●</span> Записать повтор</button>
