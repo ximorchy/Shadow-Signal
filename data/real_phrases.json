@@ -8,7 +8,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/6251084"
+    "source_url": "https://tatoeba.org/en/sentences/show/6251084",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-3071348",
@@ -19,7 +23,13 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/3071348"
+    "source_url": "https://tatoeba.org/en/sentences/show/3071348",
+    "topic": "travel",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-9505427",
@@ -30,7 +40,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/9505427"
+    "source_url": "https://tatoeba.org/en/sentences/show/9505427",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "connected"
+    ]
   },
   {
     "id": "real-6873022",
@@ -41,7 +56,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/6873022"
+    "source_url": "https://tatoeba.org/en/sentences/show/6873022",
+    "topic": "travel",
+    "skills": [
+      "connected"
+    ]
   },
   {
     "id": "real-11038815",
@@ -52,7 +71,13 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/11038815"
+    "source_url": "https://tatoeba.org/en/sentences/show/11038815",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-8392374",
@@ -63,7 +88,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/8392374"
+    "source_url": "https://tatoeba.org/en/sentences/show/8392374",
+    "topic": "work",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "real-10287421",
@@ -74,7 +103,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/10287421"
+    "source_url": "https://tatoeba.org/en/sentences/show/10287421",
+    "topic": "food",
+    "skills": [
+      "connected"
+    ]
   },
   {
     "id": "real-25616",
@@ -85,7 +118,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/25616"
+    "source_url": "https://tatoeba.org/en/sentences/show/25616",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-314482",
@@ -96,7 +134,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/314482"
+    "source_url": "https://tatoeba.org/en/sentences/show/314482",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-466562",
@@ -107,7 +149,14 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/466562"
+    "source_url": "https://tatoeba.org/en/sentences/show/466562",
+    "topic": "work",
+    "skills": [
+      "past",
+      "negative",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-940858",
@@ -118,7 +167,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/940858"
+    "source_url": "https://tatoeba.org/en/sentences/show/940858",
+    "topic": "travel",
+    "skills": [
+      "question",
+      "future"
+    ]
   },
   {
     "id": "real-12985475",
@@ -129,7 +183,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12985475"
+    "source_url": "https://tatoeba.org/en/sentences/show/12985475",
+    "topic": "travel",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "real-11449963",
@@ -140,7 +198,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/11449963"
+    "source_url": "https://tatoeba.org/en/sentences/show/11449963",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-1840842",
@@ -151,7 +214,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1840842"
+    "source_url": "https://tatoeba.org/en/sentences/show/1840842",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-315747",
@@ -162,7 +230,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/315747"
+    "source_url": "https://tatoeba.org/en/sentences/show/315747",
+    "topic": "education",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-316396",
@@ -173,7 +245,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/316396"
+    "source_url": "https://tatoeba.org/en/sentences/show/316396",
+    "topic": "people",
+    "skills": [
+      "negative"
+    ]
   },
   {
     "id": "real-279740",
@@ -184,7 +260,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/279740"
+    "source_url": "https://tatoeba.org/en/sentences/show/279740",
+    "topic": "people",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-15819",
@@ -195,7 +275,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/15819"
+    "source_url": "https://tatoeba.org/en/sentences/show/15819",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "real-568985",
@@ -206,7 +290,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/568985"
+    "source_url": "https://tatoeba.org/en/sentences/show/568985",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-10635181",
@@ -217,7 +305,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10635181"
+    "source_url": "https://tatoeba.org/en/sentences/show/10635181",
+    "topic": "everyday",
+    "skills": [
+      "connected"
+    ]
   },
   {
     "id": "real-311736",
@@ -228,7 +320,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/311736"
+    "source_url": "https://tatoeba.org/en/sentences/show/311736",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal"
+    ]
   },
   {
     "id": "real-462420",
@@ -239,7 +336,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/462420"
+    "source_url": "https://tatoeba.org/en/sentences/show/462420",
+    "topic": "people",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-2259199",
@@ -250,7 +352,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/2259199"
+    "source_url": "https://tatoeba.org/en/sentences/show/2259199",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-32430",
@@ -261,7 +367,13 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/32430"
+    "source_url": "https://tatoeba.org/en/sentences/show/32430",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-62799",
@@ -272,7 +384,13 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/62799"
+    "source_url": "https://tatoeba.org/en/sentences/show/62799",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-316959",
@@ -283,7 +401,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/316959"
+    "source_url": "https://tatoeba.org/en/sentences/show/316959",
+    "topic": "people",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-310490",
@@ -294,7 +416,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/310490"
+    "source_url": "https://tatoeba.org/en/sentences/show/310490",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-803108",
@@ -305,7 +431,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/803108"
+    "source_url": "https://tatoeba.org/en/sentences/show/803108",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-1299110",
@@ -316,7 +446,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1299110"
+    "source_url": "https://tatoeba.org/en/sentences/show/1299110",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-388604",
@@ -327,7 +461,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/388604"
+    "source_url": "https://tatoeba.org/en/sentences/show/388604",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-279729",
@@ -338,7 +476,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/279729"
+    "source_url": "https://tatoeba.org/en/sentences/show/279729",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "real-25813",
@@ -349,7 +492,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/25813"
+    "source_url": "https://tatoeba.org/en/sentences/show/25813",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-296576",
@@ -360,7 +507,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/296576"
+    "source_url": "https://tatoeba.org/en/sentences/show/296576",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-1090282",
@@ -371,7 +522,13 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1090282"
+    "source_url": "https://tatoeba.org/en/sentences/show/1090282",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "modal"
+    ]
   },
   {
     "id": "real-23383",
@@ -382,7 +539,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/23383"
+    "source_url": "https://tatoeba.org/en/sentences/show/23383",
+    "topic": "work",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-9717655",
@@ -393,7 +554,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/9717655"
+    "source_url": "https://tatoeba.org/en/sentences/show/9717655",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "modal"
+    ]
   },
   {
     "id": "real-317324",
@@ -404,7 +570,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/317324"
+    "source_url": "https://tatoeba.org/en/sentences/show/317324",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-802381",
@@ -415,7 +585,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/802381"
+    "source_url": "https://tatoeba.org/en/sentences/show/802381",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "modal"
+    ]
   },
   {
     "id": "real-1013834",
@@ -426,7 +601,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1013834"
+    "source_url": "https://tatoeba.org/en/sentences/show/1013834",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-285837",
@@ -437,7 +617,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/285837"
+    "source_url": "https://tatoeba.org/en/sentences/show/285837",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-10850",
@@ -448,7 +632,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10850"
+    "source_url": "https://tatoeba.org/en/sentences/show/10850",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "real-12666194",
@@ -459,7 +647,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12666194"
+    "source_url": "https://tatoeba.org/en/sentences/show/12666194",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-312068",
@@ -470,7 +662,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/312068"
+    "source_url": "https://tatoeba.org/en/sentences/show/312068",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-5107330",
@@ -481,7 +678,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/5107330"
+    "source_url": "https://tatoeba.org/en/sentences/show/5107330",
+    "topic": "home",
+    "skills": [
+      "connected"
+    ]
   },
   {
     "id": "real-40343",
@@ -492,7 +693,13 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/40343"
+    "source_url": "https://tatoeba.org/en/sentences/show/40343",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-13528379",
@@ -503,7 +710,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/13528379"
+    "source_url": "https://tatoeba.org/en/sentences/show/13528379",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-318713",
@@ -514,7 +725,11 @@
     "speaker": "Susan1430",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/318713"
+    "source_url": "https://tatoeba.org/en/sentences/show/318713",
+    "topic": "home",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-3157920",
@@ -525,7 +740,11 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3157920"
+    "source_url": "https://tatoeba.org/en/sentences/show/3157920",
+    "topic": "everyday",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "real-320759",
@@ -536,7 +755,12 @@
     "speaker": "jendav",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "https://tatoeba.org/eng/user/profile/jendav",
-    "source_url": "https://tatoeba.org/en/sentences/show/320759"
+    "source_url": "https://tatoeba.org/en/sentences/show/320759",
+    "topic": "people",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-460669",
@@ -547,7 +771,13 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/460669"
+    "source_url": "https://tatoeba.org/en/sentences/show/460669",
+    "topic": "travel",
+    "skills": [
+      "negative",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-1126667",
@@ -558,7 +788,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/1126667"
+    "source_url": "https://tatoeba.org/en/sentences/show/1126667",
+    "topic": "travel",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-1040414",
@@ -569,7 +803,13 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/1040414"
+    "source_url": "https://tatoeba.org/en/sentences/show/1040414",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "real-2554161",
@@ -580,7 +820,14 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/2554161"
+    "source_url": "https://tatoeba.org/en/sentences/show/2554161",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "negative",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-17615",
@@ -591,7 +838,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/17615"
+    "source_url": "https://tatoeba.org/en/sentences/show/17615",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-5849249",
@@ -602,7 +853,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/5849249"
+    "source_url": "https://tatoeba.org/en/sentences/show/5849249",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal"
+    ]
   },
   {
     "id": "real-10533478",
@@ -613,7 +869,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/10533478"
+    "source_url": "https://tatoeba.org/en/sentences/show/10533478",
+    "topic": "nature",
+    "skills": [
+      "future",
+      "articles"
+    ]
   },
   {
     "id": "real-54945",
@@ -624,7 +885,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/54945"
+    "source_url": "https://tatoeba.org/en/sentences/show/54945",
+    "topic": "everyday",
+    "skills": [
+      "connected"
+    ]
   },
   {
     "id": "real-667892",
@@ -635,7 +900,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/667892"
+    "source_url": "https://tatoeba.org/en/sentences/show/667892",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-7963762",
@@ -646,7 +915,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/7963762"
+    "source_url": "https://tatoeba.org/en/sentences/show/7963762",
+    "topic": "education",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-9176683",
@@ -657,7 +931,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/9176683"
+    "source_url": "https://tatoeba.org/en/sentences/show/9176683",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-3216773",
@@ -668,7 +946,12 @@
     "speaker": "rhys_mcg",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3216773"
+    "source_url": "https://tatoeba.org/en/sentences/show/3216773",
+    "topic": "nature",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-1396373",
@@ -679,7 +962,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1396373"
+    "source_url": "https://tatoeba.org/en/sentences/show/1396373",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-320624",
@@ -690,7 +977,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/320624"
+    "source_url": "https://tatoeba.org/en/sentences/show/320624",
+    "topic": "people",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-23054",
@@ -701,7 +992,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/23054"
+    "source_url": "https://tatoeba.org/en/sentences/show/23054",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-313830",
@@ -712,7 +1007,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/313830"
+    "source_url": "https://tatoeba.org/en/sentences/show/313830",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-301716",
@@ -723,7 +1022,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/301716"
+    "source_url": "https://tatoeba.org/en/sentences/show/301716",
+    "topic": "people",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-4129821",
@@ -734,7 +1037,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/4129821"
+    "source_url": "https://tatoeba.org/en/sentences/show/4129821",
+    "topic": "work",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-803181",
@@ -745,7 +1052,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/803181"
+    "source_url": "https://tatoeba.org/en/sentences/show/803181",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-315958",
@@ -756,7 +1068,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/315958"
+    "source_url": "https://tatoeba.org/en/sentences/show/315958",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "real-1110687",
@@ -767,7 +1084,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1110687"
+    "source_url": "https://tatoeba.org/en/sentences/show/1110687",
+    "topic": "people",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-3271212",
@@ -778,7 +1099,12 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3271212"
+    "source_url": "https://tatoeba.org/en/sentences/show/3271212",
+    "topic": "everyday",
+    "skills": [
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-301927",
@@ -789,7 +1115,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/301927"
+    "source_url": "https://tatoeba.org/en/sentences/show/301927",
+    "topic": "travel",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-300245",
@@ -800,7 +1131,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/300245"
+    "source_url": "https://tatoeba.org/en/sentences/show/300245",
+    "topic": "everyday",
+    "skills": [
+      "future"
+    ]
   },
   {
     "id": "real-277474",
@@ -811,7 +1146,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/277474"
+    "source_url": "https://tatoeba.org/en/sentences/show/277474",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-32327",
@@ -822,7 +1161,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/32327"
+    "source_url": "https://tatoeba.org/en/sentences/show/32327",
+    "topic": "everyday",
+    "skills": [
+      "conditional"
+    ]
   },
   {
     "id": "real-287936",
@@ -833,7 +1176,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/287936"
+    "source_url": "https://tatoeba.org/en/sentences/show/287936",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "real-246326",
@@ -844,7 +1192,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/246326"
+    "source_url": "https://tatoeba.org/en/sentences/show/246326",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-8143456",
@@ -855,7 +1207,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/8143456"
+    "source_url": "https://tatoeba.org/en/sentences/show/8143456",
+    "topic": "people",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-13272527",
@@ -866,7 +1222,13 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/13272527"
+    "source_url": "https://tatoeba.org/en/sentences/show/13272527",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-12222319",
@@ -877,7 +1239,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12222319"
+    "source_url": "https://tatoeba.org/en/sentences/show/12222319",
+    "topic": "travel",
+    "skills": [
+      "negative"
+    ]
   },
   {
     "id": "real-71339",
@@ -888,7 +1254,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/71339"
+    "source_url": "https://tatoeba.org/en/sentences/show/71339",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-1580250",
@@ -899,7 +1269,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1580250"
+    "source_url": "https://tatoeba.org/en/sentences/show/1580250",
+    "topic": "food",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-1670725",
@@ -910,7 +1284,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1670725"
+    "source_url": "https://tatoeba.org/en/sentences/show/1670725",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-350179",
@@ -921,7 +1300,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/350179"
+    "source_url": "https://tatoeba.org/en/sentences/show/350179",
+    "topic": "nature",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-715769",
@@ -932,7 +1316,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/715769"
+    "source_url": "https://tatoeba.org/en/sentences/show/715769",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-21604",
@@ -943,7 +1331,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/21604"
+    "source_url": "https://tatoeba.org/en/sentences/show/21604",
+    "topic": "education",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "real-436697",
@@ -954,7 +1346,13 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/436697"
+    "source_url": "https://tatoeba.org/en/sentences/show/436697",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-6121957",
@@ -965,7 +1363,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/6121957"
+    "source_url": "https://tatoeba.org/en/sentences/show/6121957",
+    "topic": "people",
+    "skills": [
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "real-1635372",
@@ -976,7 +1379,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1635372"
+    "source_url": "https://tatoeba.org/en/sentences/show/1635372",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-452276",
@@ -987,7 +1394,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/452276"
+    "source_url": "https://tatoeba.org/en/sentences/show/452276",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-7962424",
@@ -998,7 +1410,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/7962424"
+    "source_url": "https://tatoeba.org/en/sentences/show/7962424",
+    "topic": "education",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-16431",
@@ -1009,7 +1426,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/16431"
+    "source_url": "https://tatoeba.org/en/sentences/show/16431",
+    "topic": "food",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-43497",
@@ -1020,7 +1441,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/43497"
+    "source_url": "https://tatoeba.org/en/sentences/show/43497",
+    "topic": "nature",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-18908",
@@ -1031,7 +1457,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/18908"
+    "source_url": "https://tatoeba.org/en/sentences/show/18908",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-4737176",
@@ -1042,7 +1472,11 @@
     "speaker": "rhys_mcg",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/4737176"
+    "source_url": "https://tatoeba.org/en/sentences/show/4737176",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-772597",
@@ -1053,7 +1487,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/772597"
+    "source_url": "https://tatoeba.org/en/sentences/show/772597",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-9695900",
@@ -1064,7 +1502,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/9695900"
+    "source_url": "https://tatoeba.org/en/sentences/show/9695900",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-3272349",
@@ -1075,7 +1517,11 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3272349"
+    "source_url": "https://tatoeba.org/en/sentences/show/3272349",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-5868109",
@@ -1086,7 +1532,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/5868109"
+    "source_url": "https://tatoeba.org/en/sentences/show/5868109",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-11852449",
@@ -1097,7 +1548,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/11852449"
+    "source_url": "https://tatoeba.org/en/sentences/show/11852449",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-10763915",
@@ -1108,7 +1564,13 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/10763915"
+    "source_url": "https://tatoeba.org/en/sentences/show/10763915",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal",
+      "connected"
+    ]
   },
   {
     "id": "real-1499415",
@@ -1119,7 +1581,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/1499415"
+    "source_url": "https://tatoeba.org/en/sentences/show/1499415",
+    "topic": "home",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-879543",
@@ -1130,7 +1596,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/879543"
+    "source_url": "https://tatoeba.org/en/sentences/show/879543",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "connected"
+    ]
   },
   {
     "id": "real-953684",
@@ -1141,7 +1612,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/953684"
+    "source_url": "https://tatoeba.org/en/sentences/show/953684",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-11051425",
@@ -1152,7 +1627,15 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/11051425"
+    "source_url": "https://tatoeba.org/en/sentences/show/11051425",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "modal",
+      "conditional",
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-9689479",
@@ -1163,7 +1646,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/9689479"
+    "source_url": "https://tatoeba.org/en/sentences/show/9689479",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-954306",
@@ -1174,7 +1661,14 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/954306"
+    "source_url": "https://tatoeba.org/en/sentences/show/954306",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "conditional",
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-9811885",
@@ -1185,7 +1679,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/9811885"
+    "source_url": "https://tatoeba.org/en/sentences/show/9811885",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-16631",
@@ -1196,7 +1695,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/16631"
+    "source_url": "https://tatoeba.org/en/sentences/show/16631",
+    "topic": "everyday",
+    "skills": [
+      "future"
+    ]
   },
   {
     "id": "real-283912",
@@ -1207,7 +1710,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/283912"
+    "source_url": "https://tatoeba.org/en/sentences/show/283912",
+    "topic": "everyday",
+    "skills": [
+      "future",
+      "negative"
+    ]
   },
   {
     "id": "real-12016765",
@@ -1218,7 +1726,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12016765"
+    "source_url": "https://tatoeba.org/en/sentences/show/12016765",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-311889",
@@ -1229,7 +1741,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/311889"
+    "source_url": "https://tatoeba.org/en/sentences/show/311889",
+    "topic": "food",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-318725",
@@ -1240,7 +1757,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/318725"
+    "source_url": "https://tatoeba.org/en/sentences/show/318725",
+    "topic": "people",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-59023",
@@ -1251,7 +1772,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/59023"
+    "source_url": "https://tatoeba.org/en/sentences/show/59023",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "real-311716",
@@ -1262,7 +1787,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/311716"
+    "source_url": "https://tatoeba.org/en/sentences/show/311716",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-23073",
@@ -1273,7 +1802,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/23073"
+    "source_url": "https://tatoeba.org/en/sentences/show/23073",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "real-239269",
@@ -1284,7 +1817,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/239269"
+    "source_url": "https://tatoeba.org/en/sentences/show/239269",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "real-294034",
@@ -1295,7 +1833,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/294034"
+    "source_url": "https://tatoeba.org/en/sentences/show/294034",
+    "topic": "education",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-627284",
@@ -1306,7 +1848,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/627284"
+    "source_url": "https://tatoeba.org/en/sentences/show/627284",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-249068",
@@ -1317,7 +1863,13 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/249068"
+    "source_url": "https://tatoeba.org/en/sentences/show/249068",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-275853",
@@ -1328,7 +1880,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/275853"
+    "source_url": "https://tatoeba.org/en/sentences/show/275853",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-320469",
@@ -1339,7 +1895,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/320469"
+    "source_url": "https://tatoeba.org/en/sentences/show/320469",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-10162950",
@@ -1350,7 +1911,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10162950"
+    "source_url": "https://tatoeba.org/en/sentences/show/10162950",
+    "topic": "everyday",
+    "skills": [
+      "negative"
+    ]
   },
   {
     "id": "real-46871",
@@ -1361,7 +1926,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/46871"
+    "source_url": "https://tatoeba.org/en/sentences/show/46871",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-43468",
@@ -1372,7 +1942,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/43468"
+    "source_url": "https://tatoeba.org/en/sentences/show/43468",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-18676",
@@ -1383,7 +1957,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/18676"
+    "source_url": "https://tatoeba.org/en/sentences/show/18676",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-1142187",
@@ -1394,7 +1972,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1142187"
+    "source_url": "https://tatoeba.org/en/sentences/show/1142187",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-19292",
@@ -1405,7 +1988,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/19292"
+    "source_url": "https://tatoeba.org/en/sentences/show/19292",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-288073",
@@ -1416,7 +2003,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/288073"
+    "source_url": "https://tatoeba.org/en/sentences/show/288073",
+    "topic": "health",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-3272282",
@@ -1427,7 +2019,12 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3272282"
+    "source_url": "https://tatoeba.org/en/sentences/show/3272282",
+    "topic": "education",
+    "skills": [
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-8555004",
@@ -1438,7 +2035,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/8555004"
+    "source_url": "https://tatoeba.org/en/sentences/show/8555004",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-12997607",
@@ -1449,7 +2051,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12997607"
+    "source_url": "https://tatoeba.org/en/sentences/show/12997607",
+    "topic": "health",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-19330",
@@ -1460,7 +2066,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/19330"
+    "source_url": "https://tatoeba.org/en/sentences/show/19330",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "real-12266404",
@@ -1471,7 +2081,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12266404"
+    "source_url": "https://tatoeba.org/en/sentences/show/12266404",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "real-10764026",
@@ -1482,7 +2097,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10764026"
+    "source_url": "https://tatoeba.org/en/sentences/show/10764026",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "connected"
+    ]
   },
   {
     "id": "real-40197",
@@ -1493,7 +2113,11 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/40197"
+    "source_url": "https://tatoeba.org/en/sentences/show/40197",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-10096142",
@@ -1504,7 +2128,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10096142"
+    "source_url": "https://tatoeba.org/en/sentences/show/10096142",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-10127483",
@@ -1515,7 +2143,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10127483"
+    "source_url": "https://tatoeba.org/en/sentences/show/10127483",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "real-308685",
@@ -1526,7 +2159,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/308685"
+    "source_url": "https://tatoeba.org/en/sentences/show/308685",
+    "topic": "work",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "real-12618684",
@@ -1537,7 +2175,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12618684"
+    "source_url": "https://tatoeba.org/en/sentences/show/12618684",
+    "topic": "home",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-11728212",
@@ -1548,7 +2190,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/11728212"
+    "source_url": "https://tatoeba.org/en/sentences/show/11728212",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "real-2784965",
@@ -1559,7 +2206,12 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/2784965"
+    "source_url": "https://tatoeba.org/en/sentences/show/2784965",
+    "topic": "health",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-311260",
@@ -1570,7 +2222,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/311260"
+    "source_url": "https://tatoeba.org/en/sentences/show/311260",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-549171",
@@ -1581,7 +2238,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/549171"
+    "source_url": "https://tatoeba.org/en/sentences/show/549171",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-11298089",
@@ -1592,7 +2254,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/11298089"
+    "source_url": "https://tatoeba.org/en/sentences/show/11298089",
+    "topic": "everyday",
+    "skills": [
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-3140663",
@@ -1603,7 +2270,13 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3140663"
+    "source_url": "https://tatoeba.org/en/sentences/show/3140663",
+    "topic": "work",
+    "skills": [
+      "negative",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-246830",
@@ -1614,7 +2287,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/246830"
+    "source_url": "https://tatoeba.org/en/sentences/show/246830",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "real-315207",
@@ -1625,7 +2303,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/315207"
+    "source_url": "https://tatoeba.org/en/sentences/show/315207",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-939286",
@@ -1636,7 +2318,13 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/939286"
+    "source_url": "https://tatoeba.org/en/sentences/show/939286",
+    "topic": "everyday",
+    "skills": [
+      "conditional",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-1442299",
@@ -1647,7 +2335,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1442299"
+    "source_url": "https://tatoeba.org/en/sentences/show/1442299",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "real-7817513",
@@ -1658,7 +2351,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/7817513"
+    "source_url": "https://tatoeba.org/en/sentences/show/7817513",
+    "topic": "travel",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-391759",
@@ -1669,7 +2366,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/391759"
+    "source_url": "https://tatoeba.org/en/sentences/show/391759",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-7823128",
@@ -1680,7 +2381,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/7823128"
+    "source_url": "https://tatoeba.org/en/sentences/show/7823128",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-7794573",
@@ -1691,7 +2396,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/7794573"
+    "source_url": "https://tatoeba.org/en/sentences/show/7794573",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-10161598",
@@ -1702,7 +2412,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/10161598"
+    "source_url": "https://tatoeba.org/en/sentences/show/10161598",
+    "topic": "everyday",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "real-10115645",
@@ -1713,7 +2427,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/10115645"
+    "source_url": "https://tatoeba.org/en/sentences/show/10115645",
+    "topic": "education",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "real-3775152",
@@ -1724,7 +2443,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/3775152"
+    "source_url": "https://tatoeba.org/en/sentences/show/3775152",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-11652331",
@@ -1735,7 +2458,13 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/11652331"
+    "source_url": "https://tatoeba.org/en/sentences/show/11652331",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-28412",
@@ -1746,7 +2475,13 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/28412"
+    "source_url": "https://tatoeba.org/en/sentences/show/28412",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-272942",
@@ -1757,7 +2492,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/272942"
+    "source_url": "https://tatoeba.org/en/sentences/show/272942",
+    "topic": "education",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-326645",
@@ -1768,7 +2508,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/326645"
+    "source_url": "https://tatoeba.org/en/sentences/show/326645",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-276181",
@@ -1779,7 +2523,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/276181"
+    "source_url": "https://tatoeba.org/en/sentences/show/276181",
+    "topic": "people",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-10627983",
@@ -1790,7 +2538,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10627983"
+    "source_url": "https://tatoeba.org/en/sentences/show/10627983",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "real-241718",
@@ -1801,7 +2554,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/241718"
+    "source_url": "https://tatoeba.org/en/sentences/show/241718",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "real-521029",
@@ -1812,7 +2570,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/521029"
+    "source_url": "https://tatoeba.org/en/sentences/show/521029",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "real-21017",
@@ -1823,7 +2586,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/21017"
+    "source_url": "https://tatoeba.org/en/sentences/show/21017",
+    "topic": "people",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-729928",
@@ -1834,7 +2601,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/729928"
+    "source_url": "https://tatoeba.org/en/sentences/show/729928",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-279754",
@@ -1845,7 +2616,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/279754"
+    "source_url": "https://tatoeba.org/en/sentences/show/279754",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-51009",
@@ -1856,7 +2631,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/51009"
+    "source_url": "https://tatoeba.org/en/sentences/show/51009",
+    "topic": "travel",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "real-264735",
@@ -1867,7 +2647,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/264735"
+    "source_url": "https://tatoeba.org/en/sentences/show/264735",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-9511343",
@@ -1878,7 +2662,13 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/9511343"
+    "source_url": "https://tatoeba.org/en/sentences/show/9511343",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-13084553",
@@ -1889,7 +2679,11 @@
     "speaker": "rdgscratch",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/13084553"
+    "source_url": "https://tatoeba.org/en/sentences/show/13084553",
+    "topic": "everyday",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "real-2570784",
@@ -1900,7 +2694,13 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/2570784"
+    "source_url": "https://tatoeba.org/en/sentences/show/2570784",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-18160",
@@ -1911,7 +2711,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/18160"
+    "source_url": "https://tatoeba.org/en/sentences/show/18160",
+    "topic": "people",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-46176",
@@ -1922,7 +2726,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/46176"
+    "source_url": "https://tatoeba.org/en/sentences/show/46176",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-19222",
@@ -1933,7 +2742,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/19222"
+    "source_url": "https://tatoeba.org/en/sentences/show/19222",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-1792",
@@ -1944,7 +2757,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1792"
+    "source_url": "https://tatoeba.org/en/sentences/show/1792",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-273134",
@@ -1955,7 +2772,11 @@
     "speaker": "Gosum",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/273134"
+    "source_url": "https://tatoeba.org/en/sentences/show/273134",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-45481",
@@ -1966,7 +2787,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/45481"
+    "source_url": "https://tatoeba.org/en/sentences/show/45481",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-22991",
@@ -1977,7 +2802,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/22991"
+    "source_url": "https://tatoeba.org/en/sentences/show/22991",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-9471576",
@@ -1988,7 +2817,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/9471576"
+    "source_url": "https://tatoeba.org/en/sentences/show/9471576",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-5949177",
@@ -1999,7 +2832,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/5949177"
+    "source_url": "https://tatoeba.org/en/sentences/show/5949177",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-595864",
@@ -2010,7 +2847,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/595864"
+    "source_url": "https://tatoeba.org/en/sentences/show/595864",
+    "topic": "travel",
+    "skills": [
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-11358928",
@@ -2021,7 +2863,13 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/11358928"
+    "source_url": "https://tatoeba.org/en/sentences/show/11358928",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-11690636",
@@ -2032,7 +2880,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/11690636"
+    "source_url": "https://tatoeba.org/en/sentences/show/11690636",
+    "topic": "people",
+    "skills": [
+      "negative"
+    ]
   },
   {
     "id": "real-1053692",
@@ -2043,7 +2895,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1053692"
+    "source_url": "https://tatoeba.org/en/sentences/show/1053692",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "real-388293",
@@ -2054,7 +2911,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/388293"
+    "source_url": "https://tatoeba.org/en/sentences/show/388293",
+    "topic": "everyday",
+    "skills": [
+      "negative"
+    ]
   },
   {
     "id": "real-546942",
@@ -2065,7 +2926,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/546942"
+    "source_url": "https://tatoeba.org/en/sentences/show/546942",
+    "topic": "everyday",
+    "skills": [
+      "negative"
+    ]
   },
   {
     "id": "real-243794",
@@ -2076,7 +2941,11 @@
     "speaker": "Gosum",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/243794"
+    "source_url": "https://tatoeba.org/en/sentences/show/243794",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-9279923",
@@ -2087,7 +2956,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/9279923"
+    "source_url": "https://tatoeba.org/en/sentences/show/9279923",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-12995859",
@@ -2098,7 +2971,13 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12995859"
+    "source_url": "https://tatoeba.org/en/sentences/show/12995859",
+    "topic": "nature",
+    "skills": [
+      "question",
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "real-9771010",
@@ -2109,7 +2988,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/9771010"
+    "source_url": "https://tatoeba.org/en/sentences/show/9771010",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-388297",
@@ -2120,7 +3003,13 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/388297"
+    "source_url": "https://tatoeba.org/en/sentences/show/388297",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-28895",
@@ -2131,7 +3020,11 @@
     "speaker": "Gosum",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/28895"
+    "source_url": "https://tatoeba.org/en/sentences/show/28895",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-715767",
@@ -2142,7 +3035,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/715767"
+    "source_url": "https://tatoeba.org/en/sentences/show/715767",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-2799085",
@@ -2153,7 +3050,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/2799085"
+    "source_url": "https://tatoeba.org/en/sentences/show/2799085",
+    "topic": "travel",
+    "skills": [
+      "connected"
+    ]
   },
   {
     "id": "real-1132713",
@@ -2164,7 +3065,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1132713"
+    "source_url": "https://tatoeba.org/en/sentences/show/1132713",
+    "topic": "travel",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-327374",
@@ -2175,7 +3080,12 @@
     "speaker": "Gosum",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/327374"
+    "source_url": "https://tatoeba.org/en/sentences/show/327374",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-731863",
@@ -2186,7 +3096,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/731863"
+    "source_url": "https://tatoeba.org/en/sentences/show/731863",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-13845297",
@@ -2197,7 +3111,11 @@
     "speaker": "JK_Summerlin",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/13845297"
+    "source_url": "https://tatoeba.org/en/sentences/show/13845297",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-10604751",
@@ -2208,7 +3126,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10604751"
+    "source_url": "https://tatoeba.org/en/sentences/show/10604751",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-10540293",
@@ -2219,7 +3142,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/10540293"
+    "source_url": "https://tatoeba.org/en/sentences/show/10540293",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "real-11034694",
@@ -2230,7 +3158,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/11034694"
+    "source_url": "https://tatoeba.org/en/sentences/show/11034694",
+    "topic": "work",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-6912386",
@@ -2241,7 +3173,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/6912386"
+    "source_url": "https://tatoeba.org/en/sentences/show/6912386",
+    "topic": "food",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-3246543",
@@ -2252,7 +3188,13 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/3246543"
+    "source_url": "https://tatoeba.org/en/sentences/show/3246543",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-10826158",
@@ -2263,7 +3205,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10826158"
+    "source_url": "https://tatoeba.org/en/sentences/show/10826158",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-59887",
@@ -2274,7 +3220,12 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/59887"
+    "source_url": "https://tatoeba.org/en/sentences/show/59887",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-9793007",
@@ -2285,7 +3236,14 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/9793007"
+    "source_url": "https://tatoeba.org/en/sentences/show/9793007",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "future",
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "real-72187",
@@ -2296,7 +3254,13 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/72187"
+    "source_url": "https://tatoeba.org/en/sentences/show/72187",
+    "topic": "work",
+    "skills": [
+      "future",
+      "conditional",
+      "articles"
+    ]
   },
   {
     "id": "real-1212340",
@@ -2307,7 +3271,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/1212340"
+    "source_url": "https://tatoeba.org/en/sentences/show/1212340",
+    "topic": "people",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-10671800",
@@ -2318,7 +3286,11 @@
     "speaker": "CK",
     "license": "CC BY-NC-ND 3.0",
     "attribution_url": "http://www.manythings.org/tatoeba",
-    "source_url": "https://tatoeba.org/en/sentences/show/10671800"
+    "source_url": "https://tatoeba.org/en/sentences/show/10671800",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-328888",
@@ -2329,7 +3301,12 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/328888"
+    "source_url": "https://tatoeba.org/en/sentences/show/328888",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "connected"
+    ]
   },
   {
     "id": "real-263484",
@@ -2340,7 +3317,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/263484"
+    "source_url": "https://tatoeba.org/en/sentences/show/263484",
+    "topic": "people",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-5887825",
@@ -2351,7 +3332,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/5887825"
+    "source_url": "https://tatoeba.org/en/sentences/show/5887825",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "real-4450318",
@@ -2362,7 +3347,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/4450318"
+    "source_url": "https://tatoeba.org/en/sentences/show/4450318",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "real-10627855",
@@ -2373,7 +3363,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10627855"
+    "source_url": "https://tatoeba.org/en/sentences/show/10627855",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-10599246",
@@ -2384,7 +3378,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10599246"
+    "source_url": "https://tatoeba.org/en/sentences/show/10599246",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-72940",
@@ -2395,7 +3393,11 @@
     "speaker": "Auride",
     "license": "CC BY-SA 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/72940"
+    "source_url": "https://tatoeba.org/en/sentences/show/72940",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-10117948",
@@ -2406,7 +3408,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10117948"
+    "source_url": "https://tatoeba.org/en/sentences/show/10117948",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "negative"
+    ]
   },
   {
     "id": "real-5992",
@@ -2417,7 +3424,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/5992"
+    "source_url": "https://tatoeba.org/en/sentences/show/5992",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-3573370",
@@ -2428,7 +3440,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3573370"
+    "source_url": "https://tatoeba.org/en/sentences/show/3573370",
+    "topic": "education",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-19288",
@@ -2439,7 +3456,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/19288"
+    "source_url": "https://tatoeba.org/en/sentences/show/19288",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal"
+    ]
   },
   {
     "id": "real-2040149",
@@ -2450,7 +3472,12 @@
     "speaker": "PaulP",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/2040149"
+    "source_url": "https://tatoeba.org/en/sentences/show/2040149",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-22598",
@@ -2461,7 +3488,13 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/22598"
+    "source_url": "https://tatoeba.org/en/sentences/show/22598",
+    "topic": "work",
+    "skills": [
+      "question",
+      "conditional",
+      "articles"
+    ]
   },
   {
     "id": "real-10702137",
@@ -2472,7 +3505,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10702137"
+    "source_url": "https://tatoeba.org/en/sentences/show/10702137",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-46324",
@@ -2483,7 +3520,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/46324"
+    "source_url": "https://tatoeba.org/en/sentences/show/46324",
+    "topic": "people",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-11690637",
@@ -2494,7 +3536,11 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/11690637"
+    "source_url": "https://tatoeba.org/en/sentences/show/11690637",
+    "topic": "education",
+    "skills": [
+      "connected"
+    ]
   },
   {
     "id": "real-41116",
@@ -2505,7 +3551,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/41116"
+    "source_url": "https://tatoeba.org/en/sentences/show/41116",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-272499",
@@ -2516,7 +3566,12 @@
     "speaker": "Them",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/272499"
+    "source_url": "https://tatoeba.org/en/sentences/show/272499",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "connected"
+    ]
   },
   {
     "id": "real-47000",
@@ -2527,7 +3582,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/47000"
+    "source_url": "https://tatoeba.org/en/sentences/show/47000",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "real-38915",
@@ -2538,7 +3597,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/38915"
+    "source_url": "https://tatoeba.org/en/sentences/show/38915",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-497996",
@@ -2549,7 +3613,12 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/497996"
+    "source_url": "https://tatoeba.org/en/sentences/show/497996",
+    "topic": "everyday",
+    "skills": [
+      "conditional",
+      "connected"
+    ]
   },
   {
     "id": "real-20832",
@@ -2560,7 +3629,11 @@
     "speaker": "cblanken",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/20832"
+    "source_url": "https://tatoeba.org/en/sentences/show/20832",
+    "topic": "food",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-70846",
@@ -2571,7 +3644,11 @@
     "speaker": "Gosum",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/70846"
+    "source_url": "https://tatoeba.org/en/sentences/show/70846",
+    "topic": "home",
+    "skills": [
+      "future"
+    ]
   },
   {
     "id": "real-6092575",
@@ -2582,7 +3659,13 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/6092575"
+    "source_url": "https://tatoeba.org/en/sentences/show/6092575",
+    "topic": "education",
+    "skills": [
+      "future",
+      "conditional",
+      "articles"
+    ]
   },
   {
     "id": "real-7781942",
@@ -2593,7 +3676,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/7781942"
+    "source_url": "https://tatoeba.org/en/sentences/show/7781942",
+    "topic": "nature",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-2875391",
@@ -2604,7 +3691,15 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/2875391"
+    "source_url": "https://tatoeba.org/en/sentences/show/2875391",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "negative",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-1311683",
@@ -2615,7 +3710,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/1311683"
+    "source_url": "https://tatoeba.org/en/sentences/show/1311683",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "real-3028944",
@@ -2626,7 +3726,13 @@
     "speaker": "Delian",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3028944"
+    "source_url": "https://tatoeba.org/en/sentences/show/3028944",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "real-3756933",
@@ -2637,7 +3743,11 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3756933"
+    "source_url": "https://tatoeba.org/en/sentences/show/3756933",
+    "topic": "travel",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "real-388298",
@@ -2648,7 +3758,14 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/388298"
+    "source_url": "https://tatoeba.org/en/sentences/show/388298",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "negative",
+      "articles",
+      "connected"
+    ]
   },
   {
     "id": "real-8480565",
@@ -2659,7 +3776,11 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/8480565"
+    "source_url": "https://tatoeba.org/en/sentences/show/8480565",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-562082",
@@ -2670,7 +3791,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/562082"
+    "source_url": "https://tatoeba.org/en/sentences/show/562082",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-3152987",
@@ -2681,7 +3806,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3152987"
+    "source_url": "https://tatoeba.org/en/sentences/show/3152987",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "real-317456",
@@ -2692,7 +3822,11 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/317456"
+    "source_url": "https://tatoeba.org/en/sentences/show/317456",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-311646",
@@ -2703,7 +3837,12 @@
     "speaker": "RB",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/311646"
+    "source_url": "https://tatoeba.org/en/sentences/show/311646",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "real-3028958",
@@ -2714,7 +3853,11 @@
     "speaker": "Delian",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/3028958"
+    "source_url": "https://tatoeba.org/en/sentences/show/3028958",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "real-12269573",
@@ -2725,7 +3868,12 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/12269573"
+    "source_url": "https://tatoeba.org/en/sentences/show/12269573",
+    "topic": "education",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "real-10069615",
@@ -2736,7 +3884,14 @@
     "speaker": "rul",
     "license": "CC BY 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/10069615"
+    "source_url": "https://tatoeba.org/en/sentences/show/10069615",
+    "topic": "education",
+    "skills": [
+      "past",
+      "modal",
+      "conditional",
+      "negative"
+    ]
   },
   {
     "id": "real-72395",
@@ -2747,6 +3902,10 @@
     "speaker": "BE",
     "license": "CC BY-NC 4.0",
     "attribution_url": "",
-    "source_url": "https://tatoeba.org/en/sentences/show/72395"
+    "source_url": "https://tatoeba.org/en/sentences/show/72395",
+    "topic": "people",
+    "skills": [
+      "articles"
+    ]
   }
 ]

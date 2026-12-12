@@ -18,6 +18,7 @@
       </a>
       <div class="topbar-right">
         <div id="engine-status" class="engine-status"><span class="status-light"></span><span>Проверяю движок…</span></div>
+        <div class="profile-tools"><select id="profile-select" aria-label="Профиль"></select><button id="replay-profile-tour" class="tutorial-button" type="button" title="Повторить обучение" disabled>Tutorial</button><button id="add-profile" class="button button-quiet" type="button" aria-label="Добавить профиль">＋</button></div>
         <button id="add-phrase" class="button button-quiet" type="button"><span class="plus">＋</span> Своя фраза</button>
       </div>
     </header>
@@ -44,11 +45,13 @@
           <div id="level-list" class="level-list" role="group" aria-label="Уровень английского"></div>
           <div class="sidebar-rule"></div>
           <div class="section-label">СЕССИЯ</div>
-          <div class="session-card">
+          <div id="session-card" class="session-card">
             <div class="session-top"><span class="session-icon">◉</span><span id="session-date">СЕГОДНЯ</span></div>
             <strong id="session-count">0 <small>фраз</small></strong>
             <div class="session-track"><span id="session-bar"></span></div>
-            <p>Пять минут практики — уже хороший старт.</p>
+            <p>Уникальных фраз сегодня</p>
+            <div class="profile-stats"><span><b id="unique-count">0</b> изучено</span><span><b id="accuracy-count">0%</b> точность</span></div>
+            <button id="review-button" class="review-button" type="button" hidden>Повторить сложные <span id="review-count">0</span></button>
           </div>
           <div class="practice-note"><span class="lock-icon">◉</span><span><b>ПРАКТИКА РЕЧИ</b><br>Слушай, повторяй, замечай прогресс.</span></div>
         </aside>
@@ -64,6 +67,11 @@
             <button id="mode-real" type="button" aria-pressed="false">Реальные спикеры</button>
           </div>
 
+          <div class="filter-row">
+            <label>ТЕМА<select id="topic-filter" aria-label="Фильтр по теме"><option value="all">Все темы</option></select></label>
+            <label>ТИП ФРАЗЫ<select id="skill-filter" aria-label="Фильтр по типу фразы"><option value="all">Любой тип</option></select></label>
+          </div>
+
           <div class="phrase-card" id="phrase-card">
             <div class="wave-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
             <div class="phrase-card-body">
@@ -74,7 +82,7 @@
               <div class="phrase-actions">
                 <button id="listen-button" class="button button-primary" type="button"><span class="play-icon">▶</span> Слушать фразу</button>
                 <button id="record-button" class="button button-record" type="button" disabled><span class="mic-icon">●</span> Записать повтор</button>
-                <button id="reveal-button" class="button button-quiet" type="button">Показать текст</button>
+                <div class="phrase-followup"><button id="reveal-button" class="button button-quiet" type="button">Показать текст</button><span id="next-button-slot"></span></div>
               </div>
               <div id="recording-meter" class="recording-meter" hidden><span class="rec-indicator"></span><span>ИДЁТ ЗАПИСЬ</span><span id="recording-timer">00:00</span><span class="meter-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
               <div id="result-panel" class="result-panel" hidden>
@@ -88,12 +96,12 @@
 
           <div class="lesson-footer">
             <div class="playback-control"><span class="control-label">СКОРОСТЬ</span><div class="speed-options" role="group" aria-label="Скорость воспроизведения"><button type="button" data-speed="0.75">0.75×</button><button type="button" data-speed="0.9">0.9×</button><button type="button" class="selected" data-speed="1">1×</button></div></div>
-            <div class="navigation"><button id="previous-button" class="nav-button" type="button" aria-label="Предыдущая фраза">←</button><button id="next-button" class="button button-next" type="button">Следующая фраза <span>→</span></button></div>
+            <div id="navigation" class="navigation"><button id="previous-button" class="nav-button" type="button" aria-label="Предыдущая фраза">←</button><button id="next-button" class="button button-next" type="button">Следующая фраза <span>→</span></button></div>
           </div>
         </section>
       </section>
     </main>
-    <footer><span>SHADOW//SIGNAL <b>v0.1</b></span><span>LISTEN • REPEAT • IMPROVE</span></footer>
+    <footer><span>SHADOW//SIGNAL <b>v1.01</b></span><span>LISTEN • REPEAT • IMPROVE</span></footer>
   </div>
 
   <dialog id="phrase-dialog" class="phrase-dialog">
@@ -105,6 +113,30 @@
     <label for="custom-text">Фраза на английском</label><textarea id="custom-text" maxlength="300" rows="3" placeholder="Type an English sentence here."></textarea>
     <div class="dialog-actions"><button id="save-custom" class="button button-primary" type="button">Сохранить фразу →</button></div>
   </dialog>
+  <dialog id="profile-dialog" class="phrase-dialog">
+    <form method="dialog"><button class="dialog-close" aria-label="Закрыть">×</button></form>
+    <p class="eyebrow"><span class="tiny-square"></span> <span id="profile-dialog-kicker">НОВЫЙ ПРОФИЛЬ</span></p>
+    <h2 id="profile-dialog-title">Добавить профиль</h2>
+    <p id="profile-dialog-copy" class="dialog-copy">У каждого профиля свои уровень, фразы и учебный прогресс.</p>
+    <div class="profile-guide" aria-label="Как работают профили">
+      <div><span>01</span><b>Свой маршрут</b><small>Уровень и прогресс отдельно</small></div>
+      <div><span>＋</span><b>Добавить профиль</b><small>Кнопка рядом со списком</small></div>
+      <div><span>↕</span><b>Переключиться</b><small>Выбери имя вверху</small></div>
+    </div>
+    <label for="profile-name">Название профиля</label><input id="profile-name" maxlength="32" placeholder="Например, Алекс">
+    <div class="dialog-actions"><button id="save-profile" class="button button-primary" type="button">Создать профиль →</button></div>
+  </dialog>
+  <div id="profile-tour" class="profile-tour" hidden>
+    <div id="tour-dim-top" class="tour-dim"></div><div id="tour-dim-bottom" class="tour-dim"></div>
+    <div id="tour-dim-left" class="tour-dim"></div><div id="tour-dim-right" class="tour-dim"></div>
+    <div id="tour-focus" class="tour-focus"></div>
+    <section id="tour-card" class="tour-card" role="dialog" aria-modal="true" aria-labelledby="tour-title" aria-describedby="tour-copy">
+      <div class="tour-meta"><span id="tour-counter">01 / 04</span><span class="tour-progress"><i id="tour-progress-fill"></i></span></div>
+      <h2 id="tour-title"></h2>
+      <p id="tour-copy"></p>
+      <div class="tour-actions"><button id="tour-skip" type="button">Пропустить</button><div><button id="tour-previous" type="button">←</button><button id="tour-next" class="tour-next" type="button">Далее →</button></div></div>
+    </section>
+  </div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

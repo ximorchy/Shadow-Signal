@@ -3,1500 +3,2658 @@
     "id": "a1-01",
     "level": "A1",
     "title": "Morning signal",
-    "text": "I usually wake up before the alarm."
+    "text": "I usually wake up before the alarm.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-02",
     "level": "A1",
     "title": "Near home",
-    "text": "There is a café near my house."
+    "text": "There is a café near my house.",
+    "topic": "home",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-03",
     "level": "A1",
     "title": "One more stop",
-    "text": "Could you tell me where to get off?"
+    "text": "Could you tell me where to get off?",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal"
+    ]
   },
   {
     "id": "a2-01",
     "level": "A2",
     "title": "Late train",
-    "text": "The train was delayed because of the heavy rain."
+    "text": "The train was delayed because of the heavy rain.",
+    "topic": "travel",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-02",
     "level": "A2",
     "title": "New routine",
-    "text": "I have been trying to read before I go to bed."
+    "text": "I have been trying to read before I go to bed.",
+    "topic": "education",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a2-03",
     "level": "A2",
     "title": "At the market",
-    "text": "We ran out of apples, so I picked up some pears."
+    "text": "We ran out of apples, so I picked up some pears.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "b1-01",
     "level": "B1",
     "title": "A good question",
-    "text": "I was about to leave when she asked me to stay."
+    "text": "I was about to leave when she asked me to stay.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "b1-02",
     "level": "B1",
     "title": "The old camera",
-    "text": "It turned out that the camera still worked perfectly."
+    "text": "It turned out that the camera still worked perfectly.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-03",
     "level": "B1",
     "title": "Making a choice",
-    "text": "If we leave early, we should get there before sunset."
+    "text": "If we leave early, we should get there before sunset.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "conditional"
+    ]
   },
   {
     "id": "b2-01",
     "level": "B2",
     "title": "Quiet confidence",
-    "text": "She came across as calm, even though she was nervous."
+    "text": "She came across as calm, even though she was nervous.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "b2-02",
     "level": "B2",
     "title": "A moving deadline",
-    "text": "The launch was pushed back while the team addressed a few issues."
+    "text": "The launch was pushed back while the team addressed a few issues.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-03",
     "level": "B2",
     "title": "Unexpected weather",
-    "text": "We had barely reached the coast when the fog rolled in."
+    "text": "We had barely reached the coast when the fog rolled in.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "c1-01",
     "level": "C1",
     "title": "Hidden assumptions",
-    "text": "The proposal rests on an assumption that has yet to be tested."
+    "text": "The proposal rests on an assumption that has yet to be tested.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-02",
     "level": "C1",
     "title": "The bigger picture",
-    "text": "A narrow focus on short-term gains can obscure the underlying risks."
+    "text": "A narrow focus on short-term gains can obscure the underlying risks.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-03",
     "level": "C1",
     "title": "A subtle shift",
-    "text": "What began as a practical compromise gradually became the new standard."
+    "text": "What began as a practical compromise gradually became the new standard.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a1-04",
     "level": "A1",
     "title": "My family",
-    "text": "My family lives in a small town."
+    "text": "My family lives in a small town.",
+    "topic": "people",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-05",
     "level": "A1",
     "title": "A cup of tea",
-    "text": "I would like a cup of tea, please."
+    "text": "I would like a cup of tea, please.",
+    "topic": "food",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "a1-06",
     "level": "A1",
     "title": "At the bus stop",
-    "text": "The bus stop is across from the library."
+    "text": "The bus stop is across from the library.",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-07",
     "level": "A1",
     "title": "A busy day",
-    "text": "I have a busy day on Monday."
+    "text": "I have a busy day on Monday.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-08",
     "level": "A1",
     "title": "My brother",
-    "text": "My brother works in a shop near the station."
+    "text": "My brother works in a shop near the station.",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-09",
     "level": "A1",
     "title": "The weather",
-    "text": "It is sunny, but the wind is cold."
+    "text": "It is sunny, but the wind is cold.",
+    "topic": "nature",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-10",
     "level": "A1",
     "title": "A new book",
-    "text": "She has a new book in her bag."
+    "text": "She has a new book in her bag.",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-11",
     "level": "A1",
     "title": "After work",
-    "text": "We eat dinner together after work."
+    "text": "We eat dinner together after work.",
+    "topic": "food",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a1-12",
     "level": "A1",
     "title": "On the table",
-    "text": "There are two apples on the table."
+    "text": "There are two apples on the table.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-13",
     "level": "A1",
     "title": "At the weekend",
-    "text": "They visit their grandparents at the weekend."
+    "text": "They visit their grandparents at the weekend.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-14",
     "level": "A1",
     "title": "My favourite room",
-    "text": "My favourite room is the kitchen."
+    "text": "My favourite room is the kitchen.",
+    "topic": "food",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-15",
     "level": "A1",
     "title": "A short walk",
-    "text": "Let us take a short walk in the park."
+    "text": "Let us take a short walk in the park.",
+    "topic": "nature",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-16",
     "level": "A1",
     "title": "At the station",
-    "text": "The train leaves at nine o’clock."
+    "text": "The train leaves at nine o’clock.",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-17",
     "level": "A1",
     "title": "A helpful neighbour",
-    "text": "Our neighbour has a friendly dog."
+    "text": "Our neighbour has a friendly dog.",
+    "topic": "nature",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-18",
     "level": "A1",
     "title": "In the morning",
-    "text": "He drinks coffee every morning."
+    "text": "He drinks coffee every morning.",
+    "topic": "food",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a1-19",
     "level": "A1",
     "title": "A blue jacket",
-    "text": "I am wearing a blue jacket today."
+    "text": "I am wearing a blue jacket today.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-20",
     "level": "A1",
     "title": "The next street",
-    "text": "Turn left at the next street."
+    "text": "Turn left at the next street.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a1-21",
     "level": "A1",
     "title": "My birthday",
-    "text": "My birthday is in April."
+    "text": "My birthday is in April.",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a1-22",
     "level": "A1",
     "title": "A small shop",
-    "text": "There is a small shop beside the hotel."
+    "text": "There is a small shop beside the hotel.",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-23",
     "level": "A1",
     "title": "At lunchtime",
-    "text": "We usually have lunch at noon."
+    "text": "We usually have lunch at noon.",
+    "topic": "food",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a1-24",
     "level": "A1",
     "title": "A good idea",
-    "text": "That is a good idea."
+    "text": "That is a good idea.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-25",
     "level": "A1",
     "title": "The kitchen door",
-    "text": "Please close the kitchen door."
+    "text": "Please close the kitchen door.",
+    "topic": "food",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-26",
     "level": "A1",
     "title": "A family photo",
-    "text": "This photo shows my parents and me."
+    "text": "This photo shows my parents and me.",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a1-27",
     "level": "A1",
     "title": "A quiet evening",
-    "text": "We watch a film on quiet evenings."
+    "text": "We watch a film on quiet evenings.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-28",
     "level": "A1",
     "title": "The right bus",
-    "text": "Does this bus go to the city centre?"
+    "text": "Does this bus go to the city centre?",
+    "topic": "travel",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "a1-29",
     "level": "A1",
     "title": "A glass of water",
-    "text": "Could I have a glass of water?"
+    "text": "Could I have a glass of water?",
+    "topic": "food",
+    "skills": [
+      "question",
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "a1-30",
     "level": "A1",
     "title": "My old bicycle",
-    "text": "My old bicycle is in the garage."
+    "text": "My old bicycle is in the garage.",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-31",
     "level": "A1",
     "title": "A warm coat",
-    "text": "Take a warm coat because it is cold outside."
+    "text": "Take a warm coat because it is cold outside.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-32",
     "level": "A1",
     "title": "At the supermarket",
-    "text": "I need some milk and a loaf of bread."
+    "text": "I need some milk and a loaf of bread.",
+    "topic": "food",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-33",
     "level": "A1",
     "title": "A clean room",
-    "text": "The children keep their room clean."
+    "text": "The children keep their room clean.",
+    "topic": "home",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-34",
     "level": "A1",
     "title": "The first lesson",
-    "text": "Our first lesson starts at eight."
+    "text": "Our first lesson starts at eight.",
+    "topic": "education",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a1-35",
     "level": "A1",
     "title": "A friendly smile",
-    "text": "The woman at the desk gave me a friendly smile."
+    "text": "The woman at the desk gave me a friendly smile.",
+    "topic": "people",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a1-36",
     "level": "A1",
     "title": "A little tired",
-    "text": "I feel a little tired after the long walk."
+    "text": "I feel a little tired after the long walk.",
+    "topic": "health",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-37",
     "level": "A1",
     "title": "The post office",
-    "text": "The post office closes at five."
+    "text": "The post office closes at five.",
+    "topic": "work",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-38",
     "level": "A1",
     "title": "A lovely garden",
-    "text": "There are yellow flowers in the garden."
+    "text": "There are yellow flowers in the garden.",
+    "topic": "home",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-39",
     "level": "A1",
     "title": "My phone number",
-    "text": "Can you write your phone number here?"
+    "text": "Can you write your phone number here?",
+    "topic": "education",
+    "skills": [
+      "question",
+      "modal"
+    ]
   },
   {
     "id": "a1-40",
     "level": "A1",
     "title": "A late breakfast",
-    "text": "On Sundays, we have breakfast late."
+    "text": "On Sundays, we have breakfast late.",
+    "topic": "food",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a1-41",
     "level": "A1",
     "title": "Near the window",
-    "text": "Please put the chair near the window."
+    "text": "Please put the chair near the window.",
+    "topic": "home",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-42",
     "level": "A1",
     "title": "A new student",
-    "text": "A new student joined our class today."
+    "text": "A new student joined our class today.",
+    "topic": "education",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a1-43",
     "level": "A1",
     "title": "The music lesson",
-    "text": "She has a piano lesson on Thursday."
+    "text": "She has a piano lesson on Thursday.",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-44",
     "level": "A1",
     "title": "A quick snack",
-    "text": "I ate a quick snack before the meeting."
+    "text": "I ate a quick snack before the meeting.",
+    "topic": "food",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a1-45",
     "level": "A1",
     "title": "At the cinema",
-    "text": "We bought our tickets online."
+    "text": "We bought our tickets online.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a1-46",
     "level": "A1",
     "title": "A rainy afternoon",
-    "text": "It often rains here in November."
+    "text": "It often rains here in November.",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a1-47",
     "level": "A1",
     "title": "The red bag",
-    "text": "Is that red bag yours?"
+    "text": "Is that red bag yours?",
+    "topic": "everyday",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "a1-48",
     "level": "A1",
     "title": "A simple question",
-    "text": "I have a question about this word."
+    "text": "I have a question about this word.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-49",
     "level": "A1",
     "title": "On the second floor",
-    "text": "Their office is on the second floor."
+    "text": "Their office is on the second floor.",
+    "topic": "work",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a1-50",
     "level": "A1",
     "title": "A good night",
-    "text": "I sleep well when the room is quiet."
+    "text": "I sleep well when the room is quiet.",
+    "topic": "health",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "a2-04",
     "level": "A2",
     "title": "A change of plans",
-    "text": "We planned to walk, but it started to rain."
+    "text": "We planned to walk, but it started to rain.",
+    "topic": "nature",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-05",
     "level": "A2",
     "title": "The new restaurant",
-    "text": "Have you tried the new restaurant near the bridge?"
+    "text": "Have you tried the new restaurant near the bridge?",
+    "topic": "food",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-06",
     "level": "A2",
     "title": "An early start",
-    "text": "I left home early to avoid the traffic."
+    "text": "I left home early to avoid the traffic.",
+    "topic": "home",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-07",
     "level": "A2",
     "title": "A forgotten wallet",
-    "text": "She noticed that her wallet was missing."
+    "text": "She noticed that her wallet was missing.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-08",
     "level": "A2",
     "title": "The cooking class",
-    "text": "I learned how to make fresh pasta."
+    "text": "I learned how to make fresh pasta.",
+    "topic": "everyday",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "a2-09",
     "level": "A2",
     "title": "A weekend visit",
-    "text": "We are staying with my aunt for the weekend."
+    "text": "We are staying with my aunt for the weekend.",
+    "topic": "people",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-10",
     "level": "A2",
     "title": "The wrong platform",
-    "text": "We waited on the wrong platform for ten minutes."
+    "text": "We waited on the wrong platform for ten minutes.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-11",
     "level": "A2",
     "title": "A useful app",
-    "text": "This app helps me remember new words."
+    "text": "This app helps me remember new words.",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a2-12",
     "level": "A2",
     "title": "The long queue",
-    "text": "There was a long queue outside the museum."
+    "text": "There was a long queue outside the museum.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-13",
     "level": "A2",
     "title": "A rainy match",
-    "text": "The football match continued despite the rain."
+    "text": "The football match continued despite the rain.",
+    "topic": "nature",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-14",
     "level": "A2",
     "title": "A quiet place",
-    "text": "I found a quiet place to study in the library."
+    "text": "I found a quiet place to study in the library.",
+    "topic": "education",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-15",
     "level": "A2",
     "title": "A new colleague",
-    "text": "Our new colleague moved here from Spain."
+    "text": "Our new colleague moved here from Spain.",
+    "topic": "work",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-16",
     "level": "A2",
     "title": "The missed call",
-    "text": "I called him back when I saw his message."
+    "text": "I called him back when I saw his message.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "a2-17",
     "level": "A2",
     "title": "A busy morning",
-    "text": "She had already finished her tasks by lunchtime."
+    "text": "She had already finished her tasks by lunchtime.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-18",
     "level": "A2",
     "title": "The hotel room",
-    "text": "Our room overlooked a small square."
+    "text": "Our room overlooked a small square.",
+    "topic": "home",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-19",
     "level": "A2",
     "title": "A helpful tip",
-    "text": "My teacher showed me a better way to remember it."
+    "text": "My teacher showed me a better way to remember it.",
+    "topic": "education",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-20",
     "level": "A2",
     "title": "The train journey",
-    "text": "We changed trains in Bristol."
+    "text": "We changed trains in Bristol.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-21",
     "level": "A2",
     "title": "A family recipe",
-    "text": "My grandfather taught me this recipe."
+    "text": "My grandfather taught me this recipe.",
+    "topic": "food",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-22",
     "level": "A2",
     "title": "The museum ticket",
-    "text": "You can buy a ticket at the entrance."
+    "text": "You can buy a ticket at the entrance.",
+    "topic": "travel",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "a2-23",
     "level": "A2",
     "title": "A broken umbrella",
-    "text": "The wind turned my umbrella inside out."
+    "text": "The wind turned my umbrella inside out.",
+    "topic": "nature",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-24",
     "level": "A2",
     "title": "A late invitation",
-    "text": "They invited us to dinner at the last minute."
+    "text": "They invited us to dinner at the last minute.",
+    "topic": "food",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-25",
     "level": "A2",
     "title": "The morning walk",
-    "text": "I have started walking to work twice a week."
+    "text": "I have started walking to work twice a week.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-26",
     "level": "A2",
     "title": "A difficult choice",
-    "text": "He chose the smaller flat because it was closer to work."
+    "text": "He chose the smaller flat because it was closer to work.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-27",
     "level": "A2",
     "title": "The lost keys",
-    "text": "I found my keys under the sofa."
+    "text": "I found my keys under the sofa.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-28",
     "level": "A2",
     "title": "A day trip",
-    "text": "We took a day trip to a village by the sea."
+    "text": "We took a day trip to a village by the sea.",
+    "topic": "travel",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-29",
     "level": "A2",
     "title": "The cooking smell",
-    "text": "Something delicious was cooking upstairs."
+    "text": "Something delicious was cooking upstairs.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-30",
     "level": "A2",
     "title": "A new hobby",
-    "text": "She has recently taken up photography."
+    "text": "She has recently taken up photography.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-31",
     "level": "A2",
     "title": "The final exam",
-    "text": "I revised every evening during the week before the exam."
+    "text": "I revised every evening during the week before the exam.",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-32",
     "level": "A2",
     "title": "A helpful stranger",
-    "text": "A passer-by showed us the way to the station."
+    "text": "A passer-by showed us the way to the station.",
+    "topic": "travel",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-33",
     "level": "A2",
     "title": "The cold water",
-    "text": "The sea was colder than I expected."
+    "text": "The sea was colder than I expected.",
+    "topic": "nature",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-34",
     "level": "A2",
     "title": "A small repair",
-    "text": "The mechanic fixed the light on my bicycle."
+    "text": "The mechanic fixed the light on my bicycle.",
+    "topic": "travel",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-35",
     "level": "A2",
     "title": "The lunch break",
-    "text": "I usually call my sister during my lunch break."
+    "text": "I usually call my sister during my lunch break.",
+    "topic": "food",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "a2-36",
     "level": "A2",
     "title": "A busy café",
-    "text": "We had to wait until a table became free."
+    "text": "We had to wait until a table became free.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-37",
     "level": "A2",
     "title": "The wrong size",
-    "text": "These shoes are too small, so I need a larger pair."
+    "text": "These shoes are too small, so I need a larger pair.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-38",
     "level": "A2",
     "title": "A weekend job",
-    "text": "He works in a bookshop on Saturdays."
+    "text": "He works in a bookshop on Saturdays.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-39",
     "level": "A2",
     "title": "The empty beach",
-    "text": "We arrived early and had the beach almost to ourselves."
+    "text": "We arrived early and had the beach almost to ourselves.",
+    "topic": "nature",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-40",
     "level": "A2",
     "title": "A missed bus",
-    "text": "I missed the bus, so I walked to the office."
+    "text": "I missed the bus, so I walked to the office.",
+    "topic": "travel",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-41",
     "level": "A2",
     "title": "The new recipe",
-    "text": "The soup tasted better after I added some herbs."
+    "text": "The soup tasted better after I added some herbs.",
+    "topic": "food",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "a2-42",
     "level": "A2",
     "title": "A kind message",
-    "text": "Her message made me feel much better."
+    "text": "Her message made me feel much better.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-43",
     "level": "A2",
     "title": "The school concert",
-    "text": "My parents came to hear me play the piano."
+    "text": "My parents came to hear me play the piano.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-44",
     "level": "A2",
     "title": "A full suitcase",
-    "text": "I had to sit on my suitcase to close it."
+    "text": "I had to sit on my suitcase to close it.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "a2-45",
     "level": "A2",
     "title": "The garden party",
-    "text": "We brought a cake to our neighbours’ party."
+    "text": "We brought a cake to our neighbours’ party.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-46",
     "level": "A2",
     "title": "A useful map",
-    "text": "The map showed us a shorter route."
+    "text": "The map showed us a shorter route.",
+    "topic": "travel",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-47",
     "level": "A2",
     "title": "The early flight",
-    "text": "We set two alarms so that we would not oversleep."
+    "text": "We set two alarms so that we would not oversleep.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "negative"
+    ]
   },
   {
     "id": "a2-48",
     "level": "A2",
     "title": "A long phone call",
-    "text": "We talked for nearly an hour."
+    "text": "We talked for nearly an hour.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-49",
     "level": "A2",
     "title": "The noisy street",
-    "text": "I closed the window because the traffic was loud."
+    "text": "I closed the window because the traffic was loud.",
+    "topic": "home",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "a2-50",
     "level": "A2",
     "title": "A free afternoon",
-    "text": "If the weather stays fine, we will go cycling."
+    "text": "If the weather stays fine, we will go cycling.",
+    "topic": "nature",
+    "skills": [
+      "future",
+      "conditional",
+      "articles"
+    ]
   },
   {
     "id": "b1-04",
     "level": "B1",
     "title": "A missed opportunity",
-    "text": "I wish I had asked more questions during the interview."
+    "text": "I wish I had asked more questions during the interview.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-05",
     "level": "B1",
     "title": "The community garden",
-    "text": "Residents have been growing vegetables there for several years."
+    "text": "Residents have been growing vegetables there for several years.",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "b1-06",
     "level": "B1",
     "title": "An unexpected guest",
-    "text": "We were just sitting down to dinner when the doorbell rang."
+    "text": "We were just sitting down to dinner when the doorbell rang.",
+    "topic": "food",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-07",
     "level": "B1",
     "title": "A useful conversation",
-    "text": "Talking to my manager helped me see the problem differently."
+    "text": "Talking to my manager helped me see the problem differently.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-08",
     "level": "B1",
     "title": "The evening class",
-    "text": "By the time I joined the course, the group had already started."
+    "text": "By the time I joined the course, the group had already started.",
+    "topic": "education",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-09",
     "level": "B1",
     "title": "A difficult route",
-    "text": "Although the path was steep, everyone reached the top."
+    "text": "Although the path was steep, everyone reached the top.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-10",
     "level": "B1",
     "title": "The old theatre",
-    "text": "The building was renovated after it had been closed for years."
+    "text": "The building was renovated after it had been closed for years.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-11",
     "level": "B1",
     "title": "A careful decision",
-    "text": "She compared the offers before choosing a new phone."
+    "text": "She compared the offers before choosing a new phone.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b1-12",
     "level": "B1",
     "title": "The noisy neighbours",
-    "text": "I spoke to them politely, and they turned the music down."
+    "text": "I spoke to them politely, and they turned the music down.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-13",
     "level": "B1",
     "title": "A change in routine",
-    "text": "Since I started cycling to work, I have felt more energetic."
+    "text": "Since I started cycling to work, I have felt more energetic.",
+    "topic": "work",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "b1-14",
     "level": "B1",
     "title": "The science fair",
-    "text": "Our project won a prize because we explained the results clearly."
+    "text": "Our project won a prize because we explained the results clearly.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-15",
     "level": "B1",
     "title": "A delayed reply",
-    "text": "He apologised for not answering sooner."
+    "text": "He apologised for not answering sooner.",
+    "topic": "everyday",
+    "skills": [
+      "negative"
+    ]
   },
   {
     "id": "b1-16",
     "level": "B1",
     "title": "The shared office",
-    "text": "People can concentrate better when the room is not too noisy."
+    "text": "People can concentrate better when the room is not too noisy.",
+    "topic": "home",
+    "skills": [
+      "question",
+      "modal",
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "b1-17",
     "level": "B1",
     "title": "A weekend challenge",
-    "text": "We set off before sunrise and walked for six hours."
+    "text": "We set off before sunrise and walked for six hours.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "b1-18",
     "level": "B1",
     "title": "The lost document",
-    "text": "Fortunately, I had saved a copy on my computer."
+    "text": "Fortunately, I had saved a copy on my computer.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-19",
     "level": "B1",
     "title": "An awkward moment",
-    "text": "I realised I had called the waiter by the wrong name."
+    "text": "I realised I had called the waiter by the wrong name.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-20",
     "level": "B1",
     "title": "A job interview",
-    "text": "She was nervous at first, but the interviewer made her feel comfortable."
+    "text": "She was nervous at first, but the interviewer made her feel comfortable.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-21",
     "level": "B1",
     "title": "The local festival",
-    "text": "The event attracts visitors from neighbouring towns."
+    "text": "The event attracts visitors from neighbouring towns.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b1-22",
     "level": "B1",
     "title": "A broken heater",
-    "text": "We called the landlord as soon as we noticed the problem."
+    "text": "We called the landlord as soon as we noticed the problem.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-23",
     "level": "B1",
     "title": "An online course",
-    "text": "I can study whenever I have some free time."
+    "text": "I can study whenever I have some free time.",
+    "topic": "education",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "b1-24",
     "level": "B1",
     "title": "The short film",
-    "text": "The ending was surprising, even though the clues were there."
+    "text": "The ending was surprising, even though the clues were there.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-25",
     "level": "B1",
     "title": "A shared responsibility",
-    "text": "Everyone should do their part to keep the kitchen tidy."
+    "text": "Everyone should do their part to keep the kitchen tidy.",
+    "topic": "food",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b1-26",
     "level": "B1",
     "title": "The team meeting",
-    "text": "We agreed to review the plan again next month."
+    "text": "We agreed to review the plan again next month.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b1-27",
     "level": "B1",
     "title": "A family decision",
-    "text": "They decided to move after discussing it for several weeks."
+    "text": "They decided to move after discussing it for several weeks.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "b1-28",
     "level": "B1",
     "title": "The crowded market",
-    "text": "I found the stall I wanted by asking a shopkeeper for directions."
+    "text": "I found the stall I wanted by asking a shopkeeper for directions.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-29",
     "level": "B1",
     "title": "A useful experiment",
-    "text": "The results suggest that the new method saves time."
+    "text": "The results suggest that the new method saves time.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b1-30",
     "level": "B1",
     "title": "The unexpected bill",
-    "text": "I checked the details before contacting the company."
+    "text": "I checked the details before contacting the company.",
+    "topic": "work",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b1-31",
     "level": "B1",
     "title": "A train announcement",
-    "text": "Passengers were asked to use the other platform."
+    "text": "Passengers were asked to use the other platform.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-32",
     "level": "B1",
     "title": "The new schedule",
-    "text": "The change means that I can finish work earlier on Fridays."
+    "text": "The change means that I can finish work earlier on Fridays.",
+    "topic": "work",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b1-33",
     "level": "B1",
     "title": "A memorable trip",
-    "text": "We got lost once, but that became our favourite part of the journey."
+    "text": "We got lost once, but that became our favourite part of the journey.",
+    "topic": "travel",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-34",
     "level": "B1",
     "title": "The wildlife centre",
-    "text": "Visitors can watch the birds without disturbing them."
+    "text": "Visitors can watch the birds without disturbing them.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b1-35",
     "level": "B1",
     "title": "A neighbour’s advice",
-    "text": "She recommended a plumber who had done excellent work for her."
+    "text": "She recommended a plumber who had done excellent work for her.",
+    "topic": "work",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-36",
     "level": "B1",
     "title": "An important deadline",
-    "text": "I broke the assignment into smaller tasks to finish it on time."
+    "text": "I broke the assignment into smaller tasks to finish it on time.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-37",
     "level": "B1",
     "title": "The first performance",
-    "text": "Although I forgot one line, the audience was very supportive."
+    "text": "Although I forgot one line, the audience was very supportive.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-38",
     "level": "B1",
     "title": "A healthier habit",
-    "text": "Replacing my afternoon coffee with water has helped me sleep."
+    "text": "Replacing my afternoon coffee with water has helped me sleep.",
+    "topic": "food",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "b1-39",
     "level": "B1",
     "title": "The rental flat",
-    "text": "We asked the owner to repair the leaking tap before we moved in."
+    "text": "We asked the owner to repair the leaking tap before we moved in.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-40",
     "level": "B1",
     "title": "A missed connection",
-    "text": "The first train was late, so I missed the connection in Leeds."
+    "text": "The first train was late, so I missed the connection in Leeds.",
+    "topic": "travel",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-41",
     "level": "B1",
     "title": "The book discussion",
-    "text": "We each chose a different character to talk about."
+    "text": "We each chose a different character to talk about.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-42",
     "level": "B1",
     "title": "A local custom",
-    "text": "New visitors are often surprised by how late people eat dinner."
+    "text": "New visitors are often surprised by how late people eat dinner.",
+    "topic": "food",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "b1-43",
     "level": "B1",
     "title": "The charity event",
-    "text": "Volunteers had prepared everything before the guests arrived."
+    "text": "Volunteers had prepared everything before the guests arrived.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-44",
     "level": "B1",
     "title": "A confident speaker",
-    "text": "He slowed down and made eye contact with the audience."
+    "text": "He slowed down and made eye contact with the audience.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-45",
     "level": "B1",
     "title": "The winter storm",
-    "text": "Several roads were closed while crews cleared the snow."
+    "text": "Several roads were closed while crews cleared the snow.",
+    "topic": "nature",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-46",
     "level": "B1",
     "title": "An old friend",
-    "text": "We picked up our conversation as if we had seen each other yesterday."
+    "text": "We picked up our conversation as if we had seen each other yesterday.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "conditional"
+    ]
   },
   {
     "id": "b1-47",
     "level": "B1",
     "title": "The recycling scheme",
-    "text": "More people joined after the council explained how it worked."
+    "text": "More people joined after the council explained how it worked.",
+    "topic": "people",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-48",
     "level": "B1",
     "title": "A careful explanation",
-    "text": "She used a simple example to make the idea easier to understand."
+    "text": "She used a simple example to make the idea easier to understand.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-49",
     "level": "B1",
     "title": "A new opportunity",
-    "text": "The position sounded interesting, so I decided to apply."
+    "text": "The position sounded interesting, so I decided to apply.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b1-50",
     "level": "B1",
     "title": "The final decision",
-    "text": "After considering both options, they chose to stay."
+    "text": "After considering both options, they chose to stay.",
+    "topic": "everyday",
+    "skills": [
+      "past"
+    ]
   },
   {
     "id": "b2-04",
     "level": "B2",
     "title": "A shifting priority",
-    "text": "The company revised its priorities after customer feedback revealed a different need."
+    "text": "The company revised its priorities after customer feedback revealed a different need.",
+    "topic": "work",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-05",
     "level": "B2",
     "title": "An overlooked detail",
-    "text": "Had we checked the figures earlier, we might have spotted the discrepancy."
+    "text": "Had we checked the figures earlier, we might have spotted the discrepancy.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b2-06",
     "level": "B2",
     "title": "A lasting impression",
-    "text": "Her thoughtful questions left a stronger impression than her polished presentation."
+    "text": "Her thoughtful questions left a stronger impression than her polished presentation.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-07",
     "level": "B2",
     "title": "A public consultation",
-    "text": "Residents were invited to comment before the final design was approved."
+    "text": "Residents were invited to comment before the final design was approved.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-08",
     "level": "B2",
     "title": "The wider impact",
-    "text": "The policy could have consequences beyond the department that introduced it."
+    "text": "The policy could have consequences beyond the department that introduced it.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b2-09",
     "level": "B2",
     "title": "A cautious forecast",
-    "text": "Analysts expect demand to recover gradually, provided borrowing costs remain stable."
+    "text": "Analysts expect demand to recover gradually, provided borrowing costs remain stable.",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "b2-10",
     "level": "B2",
     "title": "A matter of trust",
-    "text": "The team worked more effectively once responsibilities had been made explicit."
+    "text": "The team worked more effectively once responsibilities had been made explicit.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-11",
     "level": "B2",
     "title": "A practical compromise",
-    "text": "Neither side got everything it wanted, but both accepted the revised schedule."
+    "text": "Neither side got everything it wanted, but both accepted the revised schedule.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-12",
     "level": "B2",
     "title": "An awkward transition",
-    "text": "The new system was introduced so quickly that several employees struggled to adapt."
+    "text": "The new system was introduced so quickly that several employees struggled to adapt.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-13",
     "level": "B2",
     "title": "A misleading headline",
-    "text": "The article offered a more nuanced account than its title suggested."
+    "text": "The article offered a more nuanced account than its title suggested.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-14",
     "level": "B2",
     "title": "An uncertain outcome",
-    "text": "Even with careful planning, the result remained difficult to predict."
+    "text": "Even with careful planning, the result remained difficult to predict.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-15",
     "level": "B2",
     "title": "A promising approach",
-    "text": "The pilot scheme produced encouraging results without requiring additional staff."
+    "text": "The pilot scheme produced encouraging results without requiring additional staff.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-16",
     "level": "B2",
     "title": "A disputed claim",
-    "text": "The author supports the argument with evidence from several independent studies."
+    "text": "The author supports the argument with evidence from several independent studies.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-17",
     "level": "B2",
     "title": "A modest investment",
-    "text": "The upgrade cost less than expected and reduced maintenance demands."
+    "text": "The upgrade cost less than expected and reduced maintenance demands.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-18",
     "level": "B2",
     "title": "An unexpected setback",
-    "text": "A supplier’s delay forced the organisers to revise the launch date."
+    "text": "A supplier’s delay forced the organisers to revise the launch date.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-19",
     "level": "B2",
     "title": "A complex issue",
-    "text": "The debate cannot be reduced to a simple choice between growth and conservation."
+    "text": "The debate cannot be reduced to a simple choice between growth and conservation.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-20",
     "level": "B2",
     "title": "A careful distinction",
-    "text": "The report separates what the data demonstrate from what researchers infer."
+    "text": "The report separates what the data demonstrate from what researchers infer.",
+    "topic": "work",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "b2-21",
     "level": "B2",
     "title": "A stronger case",
-    "text": "Her proposal became more persuasive after she addressed the likely objections."
+    "text": "Her proposal became more persuasive after she addressed the likely objections.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-22",
     "level": "B2",
     "title": "An uneasy agreement",
-    "text": "They reached a settlement while acknowledging that important disagreements remained."
+    "text": "They reached a settlement while acknowledging that important disagreements remained.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-23",
     "level": "B2",
     "title": "A changing landscape",
-    "text": "Independent publishers have adapted by building closer relationships with readers."
+    "text": "Independent publishers have adapted by building closer relationships with readers.",
+    "topic": "everyday",
+    "skills": [
+      "general"
+    ]
   },
   {
     "id": "b2-24",
     "level": "B2",
     "title": "A reasonable concern",
-    "text": "Several residents questioned whether the benefits would justify the disruption."
+    "text": "Several residents questioned whether the benefits would justify the disruption.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b2-25",
     "level": "B2",
     "title": "A measured response",
-    "text": "The director acknowledged the criticism without making promises she could not keep."
+    "text": "The director acknowledged the criticism without making promises she could not keep.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "b2-26",
     "level": "B2",
     "title": "A missed signal",
-    "text": "The early warning was overlooked because it appeared unrelated to the main issue."
+    "text": "The early warning was overlooked because it appeared unrelated to the main issue.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-27",
     "level": "B2",
     "title": "A lasting solution",
-    "text": "Short-term fixes may ease the symptoms without addressing their underlying cause."
+    "text": "Short-term fixes may ease the symptoms without addressing their underlying cause.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b2-28",
     "level": "B2",
     "title": "An ambitious target",
-    "text": "The organisation is unlikely to meet its target unless recruitment accelerates."
+    "text": "The organisation is unlikely to meet its target unless recruitment accelerates.",
+    "topic": "everyday",
+    "skills": [
+      "conditional",
+      "articles"
+    ]
   },
   {
     "id": "b2-29",
     "level": "B2",
     "title": "A competing explanation",
-    "text": "The same pattern could be explained by changes in reporting practices."
+    "text": "The same pattern could be explained by changes in reporting practices.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b2-30",
     "level": "B2",
     "title": "A difficult trade-off",
-    "text": "Reducing costs may improve efficiency while limiting access for some users."
+    "text": "Reducing costs may improve efficiency while limiting access for some users.",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "b2-31",
     "level": "B2",
     "title": "A quiet transformation",
-    "text": "Over time, digital tools have changed how small teams coordinate their work."
+    "text": "Over time, digital tools have changed how small teams coordinate their work.",
+    "topic": "work",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "b2-32",
     "level": "B2",
     "title": "A careful review",
-    "text": "The committee postponed its decision until the financial assumptions were checked."
+    "text": "The committee postponed its decision until the financial assumptions were checked.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-33",
     "level": "B2",
     "title": "An unexpected benefit",
-    "text": "The redesign made the site easier to navigate as well as more visually appealing."
+    "text": "The redesign made the site easier to navigate as well as more visually appealing.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-34",
     "level": "B2",
     "title": "A fragile recovery",
-    "text": "The sector has improved, although many smaller firms remain vulnerable."
+    "text": "The sector has improved, although many smaller firms remain vulnerable.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-35",
     "level": "B2",
     "title": "A persuasive account",
-    "text": "The documentary combines personal testimony with a broader historical perspective."
+    "text": "The documentary combines personal testimony with a broader historical perspective.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-36",
     "level": "B2",
     "title": "A revised estimate",
-    "text": "Once transport costs were included, the project appeared less affordable."
+    "text": "Once transport costs were included, the project appeared less affordable.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-37",
     "level": "B2",
     "title": "A shared objective",
-    "text": "The partners agreed on the goal, even though they preferred different methods."
+    "text": "The partners agreed on the goal, even though they preferred different methods.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-38",
     "level": "B2",
     "title": "A subtle distinction",
-    "text": "Being available at all times is not the same as being consistently productive."
+    "text": "Being available at all times is not the same as being consistently productive.",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "b2-39",
     "level": "B2",
     "title": "A gradual decline",
-    "text": "Attendance fell steadily after the service moved to a less convenient location."
+    "text": "Attendance fell steadily after the service moved to a less convenient location.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-40",
     "level": "B2",
     "title": "A careful negotiation",
-    "text": "Both parties made concessions to avoid a prolonged legal dispute."
+    "text": "Both parties made concessions to avoid a prolonged legal dispute.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-41",
     "level": "B2",
     "title": "An incomplete picture",
-    "text": "The survey captures current opinions but says little about how they may change."
+    "text": "The survey captures current opinions but says little about how they may change.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b2-42",
     "level": "B2",
     "title": "A welcome improvement",
-    "text": "The revised process has reduced errors without slowing down routine work."
+    "text": "The revised process has reduced errors without slowing down routine work.",
+    "topic": "work",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-43",
     "level": "B2",
     "title": "A contested proposal",
-    "text": "Opponents argued that the plan had been developed without sufficient public input."
+    "text": "Opponents argued that the plan had been developed without sufficient public input.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-44",
     "level": "B2",
     "title": "A useful framework",
-    "text": "The model helps researchers compare cases that would otherwise seem unrelated."
+    "text": "The model helps researchers compare cases that would otherwise seem unrelated.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "b2-45",
     "level": "B2",
     "title": "An unintended effect",
-    "text": "The discount increased sales but also encouraged customers to delay future purchases."
+    "text": "The discount increased sales but also encouraged customers to delay future purchases.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-46",
     "level": "B2",
     "title": "A difficult adjustment",
-    "text": "Staff needed time to adapt to a schedule that changed from week to week."
+    "text": "Staff needed time to adapt to a schedule that changed from week to week.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "b2-47",
     "level": "B2",
     "title": "An informed choice",
-    "text": "Customers can make better decisions when fees and conditions are explained clearly."
+    "text": "Customers can make better decisions when fees and conditions are explained clearly.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal"
+    ]
   },
   {
     "id": "b2-48",
     "level": "B2",
     "title": "A broader perspective",
-    "text": "Looking beyond quarterly results revealed a more sustainable pattern of growth."
+    "text": "Looking beyond quarterly results revealed a more sustainable pattern of growth.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-49",
     "level": "B2",
     "title": "A cautious endorsement",
-    "text": "The reviewers supported the proposal, subject to several safeguards."
+    "text": "The reviewers supported the proposal, subject to several safeguards.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "b2-50",
     "level": "B2",
     "title": "A stronger connection",
-    "text": "Regular feedback helped the designers understand how people used the product."
+    "text": "Regular feedback helped the designers understand how people used the product.",
+    "topic": "people",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "c1-04",
     "level": "C1",
     "title": "The limits of prediction",
-    "text": "Forecasts are most useful when their assumptions are made explicit."
+    "text": "Forecasts are most useful when their assumptions are made explicit.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "c1-05",
     "level": "C1",
     "title": "An evidential gap",
-    "text": "The available findings are suggestive, but they do not establish a causal relationship."
+    "text": "The available findings are suggestive, but they do not establish a causal relationship.",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "c1-06",
     "level": "C1",
     "title": "A qualified conclusion",
-    "text": "The evidence supports a narrower claim than the authors initially proposed."
+    "text": "The evidence supports a narrower claim than the authors initially proposed.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-07",
     "level": "C1",
     "title": "Institutional memory",
-    "text": "When experienced staff leave, organisations may lose knowledge that was never documented."
+    "text": "When experienced staff leave, organisations may lose knowledge that was never documented.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "modal",
+      "negative"
+    ]
   },
   {
     "id": "c1-08",
     "level": "C1",
     "title": "The cost of convenience",
-    "text": "Features designed to save time can introduce dependencies that are difficult to reverse."
+    "text": "Features designed to save time can introduce dependencies that are difficult to reverse.",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "c1-09",
     "level": "C1",
     "title": "A shifting consensus",
-    "text": "What now appears self-evident emerged from years of dispute and revision."
+    "text": "What now appears self-evident emerged from years of dispute and revision.",
+    "topic": "everyday",
+    "skills": [
+      "question"
+    ]
   },
   {
     "id": "c1-10",
     "level": "C1",
     "title": "A matter of interpretation",
-    "text": "The figures are not inherently contradictory; they answer different questions."
+    "text": "The figures are not inherently contradictory; they answer different questions.",
+    "topic": "everyday",
+    "skills": [
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "c1-11",
     "level": "C1",
     "title": "An uneven transition",
-    "text": "The reform delivered clear benefits in some regions while imposing new burdens elsewhere."
+    "text": "The reform delivered clear benefits in some regions while imposing new burdens elsewhere.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-12",
     "level": "C1",
     "title": "The language of policy",
-    "text": "Broad commitments can conceal substantial disagreement over practical implementation."
+    "text": "Broad commitments can conceal substantial disagreement over practical implementation.",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "c1-13",
     "level": "C1",
     "title": "A more precise account",
-    "text": "The revised description distinguishes correlation from the mechanisms that might explain it."
+    "text": "The revised description distinguishes correlation from the mechanisms that might explain it.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-14",
     "level": "C1",
     "title": "An unresolved tension",
-    "text": "The institution seeks both consistency of standards and sensitivity to local circumstances."
+    "text": "The institution seeks both consistency of standards and sensitivity to local circumstances.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-15",
     "level": "C1",
     "title": "The value of restraint",
-    "text": "A persuasive analysis sometimes depends on acknowledging what cannot be known."
+    "text": "A persuasive analysis sometimes depends on acknowledging what cannot be known.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "c1-16",
     "level": "C1",
     "title": "A qualified endorsement",
-    "text": "The panel approved the approach, while recommending safeguards against foreseeable misuse."
+    "text": "The panel approved the approach, while recommending safeguards against foreseeable misuse.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-17",
     "level": "C1",
     "title": "An inherited framework",
-    "text": "The categories we use to describe a problem can shape the solutions we consider."
+    "text": "The categories we use to describe a problem can shape the solutions we consider.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-18",
     "level": "C1",
     "title": "A consequential omission",
-    "text": "Leaving out the maintenance costs made the initial estimate appear artificially low."
+    "text": "Leaving out the maintenance costs made the initial estimate appear artificially low.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "c1-19",
     "level": "C1",
     "title": "A contested legacy",
-    "text": "The reform is remembered differently by those who benefited and those who bore its costs."
+    "text": "The reform is remembered differently by those who benefited and those who bore its costs.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "c1-20",
     "level": "C1",
     "title": "The burden of proof",
-    "text": "Those advancing an extraordinary claim must provide evidence proportionate to it."
+    "text": "Those advancing an extraordinary claim must provide evidence proportionate to it.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-21",
     "level": "C1",
     "title": "An unstable measure",
-    "text": "A metric designed for comparison may become misleading when people begin optimising for it."
+    "text": "A metric designed for comparison may become misleading when people begin optimising for it.",
+    "topic": "people",
+    "skills": [
+      "question",
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-22",
     "level": "C1",
     "title": "A distinction in scope",
-    "text": "The study examines access to services rather than the quality of the outcomes they produce."
+    "text": "The study examines access to services rather than the quality of the outcomes they produce.",
+    "topic": "education",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-23",
     "level": "C1",
     "title": "A durable principle",
-    "text": "The policy has changed repeatedly, but its underlying commitment has remained intact."
+    "text": "The policy has changed repeatedly, but its underlying commitment has remained intact.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "c1-24",
     "level": "C1",
     "title": "An implicit assumption",
-    "text": "The argument presumes that demand will remain constant as prices rise."
+    "text": "The argument presumes that demand will remain constant as prices rise.",
+    "topic": "everyday",
+    "skills": [
+      "future",
+      "articles"
+    ]
   },
   {
     "id": "c1-25",
     "level": "C1",
     "title": "A strategic ambiguity",
-    "text": "The wording allowed negotiators to reach agreement without resolving their central dispute."
+    "text": "The wording allowed negotiators to reach agreement without resolving their central dispute.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-26",
     "level": "C1",
     "title": "A provisional judgment",
-    "text": "Until the independent review is complete, any firm conclusion would be premature."
+    "text": "Until the independent review is complete, any firm conclusion would be premature.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-27",
     "level": "C1",
     "title": "The dynamics of trust",
-    "text": "Confidence is difficult to rebuild when explanations arrive only after decisions have been made."
+    "text": "Confidence is difficult to rebuild when explanations arrive only after decisions have been made.",
+    "topic": "travel",
+    "skills": [
+      "question",
+      "past"
+    ]
   },
   {
     "id": "c1-28",
     "level": "C1",
     "title": "A cumulative effect",
-    "text": "Small procedural delays can become significant when repeated across an entire system."
+    "text": "Small procedural delays can become significant when repeated across an entire system.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-29",
     "level": "C1",
     "title": "A practical limitation",
-    "text": "The method is rigorous, although its data requirements restrict wider application."
+    "text": "The method is rigorous, although its data requirements restrict wider application.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-30",
     "level": "C1",
     "title": "An overlooked incentive",
-    "text": "The scheme rewards the number of cases processed rather than the quality of their resolution."
+    "text": "The scheme rewards the number of cases processed rather than the quality of their resolution.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-31",
     "level": "C1",
     "title": "A broader implication",
-    "text": "If the pattern holds elsewhere, the findings may require a reassessment of current guidance."
+    "text": "If the pattern holds elsewhere, the findings may require a reassessment of current guidance.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "conditional",
+      "articles"
+    ]
   },
   {
     "id": "c1-32",
     "level": "C1",
     "title": "The appearance of neutrality",
-    "text": "A supposedly neutral framework can still privilege certain interests over others."
+    "text": "A supposedly neutral framework can still privilege certain interests over others.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-33",
     "level": "C1",
     "title": "A conditional benefit",
-    "text": "The intervention is likely to help, provided that support continues beyond the pilot phase."
+    "text": "The intervention is likely to help, provided that support continues beyond the pilot phase.",
+    "topic": "everyday",
+    "skills": [
+      "conditional",
+      "articles"
+    ]
   },
   {
     "id": "c1-34",
     "level": "C1",
     "title": "A layered explanation",
-    "text": "The outcome reflects several interacting pressures rather than a single decisive cause."
+    "text": "The outcome reflects several interacting pressures rather than a single decisive cause.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-35",
     "level": "C1",
     "title": "An alternative reading",
-    "text": "The silence may indicate uncertainty rather than agreement with the proposal."
+    "text": "The silence may indicate uncertainty rather than agreement with the proposal.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-36",
     "level": "C1",
     "title": "The resilience of a system",
-    "text": "A robust institution can absorb local failures without allowing them to become systemic."
+    "text": "A robust institution can absorb local failures without allowing them to become systemic.",
+    "topic": "everyday",
+    "skills": [
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-37",
     "level": "C1",
     "title": "A question of legitimacy",
-    "text": "Public acceptance depends partly on whether the process is seen as fair."
+    "text": "Public acceptance depends partly on whether the process is seen as fair.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "c1-38",
     "level": "C1",
     "title": "A narrow mandate",
-    "text": "The commission was asked to assess feasibility, not to decide whether the project was desirable."
+    "text": "The commission was asked to assess feasibility, not to decide whether the project was desirable.",
+    "topic": "work",
+    "skills": [
+      "past",
+      "negative",
+      "articles"
+    ]
   },
   {
     "id": "c1-39",
     "level": "C1",
     "title": "An asymmetric risk",
-    "text": "The potential gains are widely shared, whereas the costs fall on a relatively small group."
+    "text": "The potential gains are widely shared, whereas the costs fall on a relatively small group.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-40",
     "level": "C1",
     "title": "A changing baseline",
-    "text": "Improvements look substantial when measured against a recent crisis, but modest against longer trends."
+    "text": "Improvements look substantial when measured against a recent crisis, but modest against longer trends.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "c1-41",
     "level": "C1",
     "title": "A methodological caveat",
-    "text": "Because participation was voluntary, the sample may overrepresent those with strong opinions."
+    "text": "Because participation was voluntary, the sample may overrepresent those with strong opinions.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-42",
     "level": "C1",
     "title": "The limits of analogy",
-    "text": "The comparison is illuminating up to a point, but the two cases differ in crucial respects."
+    "text": "The comparison is illuminating up to a point, but the two cases differ in crucial respects.",
+    "topic": "everyday",
+    "skills": [
+      "articles"
+    ]
   },
   {
     "id": "c1-43",
     "level": "C1",
     "title": "A strategic reassessment",
-    "text": "Faced with weaker demand, the board reconsidered the expansion it had approved months earlier."
+    "text": "Faced with weaker demand, the board reconsidered the expansion it had approved months earlier.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "c1-44",
     "level": "C1",
     "title": "The durability of evidence",
-    "text": "A conclusion becomes more credible when independent methods produce comparable results."
+    "text": "A conclusion becomes more credible when independent methods produce comparable results.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "articles"
+    ]
   },
   {
     "id": "c1-45",
     "level": "C1",
     "title": "An institutional trade-off",
-    "text": "Central oversight can ensure consistency, yet it may leave little room for local judgment."
+    "text": "Central oversight can ensure consistency, yet it may leave little room for local judgment.",
+    "topic": "home",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "c1-46",
     "level": "C1",
     "title": "A misplaced certainty",
-    "text": "The confidence of the presentation exceeded what the underlying data could support."
+    "text": "The confidence of the presentation exceeded what the underlying data could support.",
+    "topic": "everyday",
+    "skills": [
+      "question",
+      "modal",
+      "articles"
+    ]
   },
   {
     "id": "c1-47",
     "level": "C1",
     "title": "The distribution of risk",
-    "text": "Responsibility should be assigned to those best placed to anticipate and reduce potential harm."
+    "text": "Responsibility should be assigned to those best placed to anticipate and reduce potential harm.",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "c1-48",
     "level": "C1",
     "title": "A consequential distinction",
-    "text": "Treating absence of evidence as evidence of absence can lead to unwarranted certainty."
+    "text": "Treating absence of evidence as evidence of absence can lead to unwarranted certainty.",
+    "topic": "everyday",
+    "skills": [
+      "modal"
+    ]
   },
   {
     "id": "c1-49",
     "level": "C1",
     "title": "A retrospective account",
-    "text": "With hindsight, several minor warnings appear more significant than they seemed at the time."
+    "text": "With hindsight, several minor warnings appear more significant than they seemed at the time.",
+    "topic": "everyday",
+    "skills": [
+      "past",
+      "articles"
+    ]
   },
   {
     "id": "c1-50",
     "level": "C1",
     "title": "An evolving standard",
-    "text": "Professional expectations develop as new evidence changes what competent practice requires."
+    "text": "Professional expectations develop as new evidence changes what competent practice requires.",
+    "topic": "everyday",
+    "skills": [
+      "question"
+    ]
   }
 ]

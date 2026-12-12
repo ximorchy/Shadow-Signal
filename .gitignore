@@ -1,6 +1,7 @@
 .venv/
 .model-cache/
 .voice-cache/
+logs/
 __pycache__/
 *.py[cod]
 todo-list
